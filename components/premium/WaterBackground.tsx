@@ -63,11 +63,11 @@ void main() {
 
   // Deeper toward the bottom of the screen, brighter near the top, like light from above.
   float depth = mix(0.55, 1.0, uv.y * scale / uRes.y);
-  // Straight (non-premultiplied) colour: hue in rgb, strength in alpha.
+  // Premultiplied colour (rgb already scaled by alpha): every browser composites this the same way.
   float light = smoothstep(0.12, 0.75, c) * depth;
   float a = clamp(light * 0.42 + crest * 0.55, 0.0, 0.75);
   vec3 col = mix(vec3(1.0, 0.24, 0.16), vec3(1.0, 0.72, 0.6), clamp(light * 0.6 + crest, 0.0, 1.0));
-  gl_FragColor = vec4(col, a);
+  gl_FragColor = vec4(col * a, a);
 }
 `;
 
@@ -81,7 +81,7 @@ export function WaterBackground() {
   useEffect(() => {
     const canvas = ref.current;
     if (!canvas) return;
-    const gl = canvas.getContext("webgl", { alpha: true, premultipliedAlpha: false, antialias: false, powerPreference: "low-power" });
+    const gl = canvas.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: "low-power" });
     if (!gl) return;
 
     const compile = (type: number, src: string) => {
