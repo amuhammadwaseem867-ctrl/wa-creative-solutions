@@ -26,8 +26,8 @@ export const contact = {
     { display: "+92 346 5187384", href: "tel:+923465187384" },
     { display: "+27 61 069 7051", href: "tel:+27610697051", label: "South Africa" },
   ] as { display: string; href: string; label?: string }[],
-  /** WhatsApp link, set when a WhatsApp business number is confirmed. */
-  whatsapp: null as string | null,
+  /** WhatsApp chat link (+92 346 5187384). */
+  whatsapp: "https://wa.me/923465187384" as string | null,
   location: "Rawalpindi, Pakistan",
   /** Every published address; the first is the studio's base. */
   locations: [
