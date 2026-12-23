@@ -92,7 +92,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
           <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
               <p className="label-caps fade-up mb-6 flex flex-wrap items-center gap-3 text-mute">
-                <span className="inline-flex items-center gap-2 border border-white/20 px-3 py-1 text-paper">
+                <span className="glass inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-paper">
                   {live && <span className="h-1.5 w-1.5 rounded-full bg-[#3ddc84]" aria-hidden />}
                   {live ? "Live project" : "Concept project"}
                 </span>
@@ -103,7 +103,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
                 <span>{project.title}</span>
               </h1>
             </div>
-            <div className="fade-up lg:col-span-4" style={{ "--d": "200ms" } as React.CSSProperties}>
+            <div className="fade-up glass rounded-[24px] p-6 sm:p-7 lg:col-span-4" style={{ "--d": "200ms" } as React.CSSProperties}>
               <p className="text-lead text-paper/80">{project.summary}</p>
               {project.liveUrl && (
                 <ButtonLink href={project.liveUrl} className="mt-7">
@@ -119,7 +119,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
               <ProjectStage project={project} sizes="(min-width: 1280px) 1200px, 100vw" priority />
             </div>
           ) : (
-            <div className={`relative overflow-hidden bg-ink-3 ${landscapeCover ? "aspect-[16/9]" : "aspect-[4/5] sm:aspect-[16/10]"}`}>
+            <div className={`relative overflow-hidden rounded-[28px] border border-white/10 bg-ink-3 ${landscapeCover ? "aspect-[16/9]" : "aspect-[4/5] sm:aspect-[16/10]"}`}>
               {project.cover.video ? (
                 <MotionVideo image={{ ...project.cover, video: project.cover.video }} className="absolute inset-0 h-full w-full object-cover" />
               ) : (
@@ -139,7 +139,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
 
       <section className="section-y" aria-label="Project overview">
         <div className="container-site grid gap-14 lg:grid-cols-12">
-          <dl className="grid content-start gap-8 border-t border-line pt-8 sm:grid-cols-2 lg:col-span-4 lg:grid-cols-1">
+          <dl className="glass grid content-start gap-8 rounded-[28px] p-6 sm:grid-cols-2 sm:p-8 lg:col-span-4 lg:grid-cols-1">
             <div>
               <dt className="label-caps text-mute">Type</dt>
               <dd className="mt-2">{live ? "Live, deployed build" : project.liveUrl ? "Concept, online as a demo (no client)" : "Self-initiated concept (no client)"}</dd>
@@ -158,7 +158,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
               <dt className="label-caps text-mute">Services delivered</dt>
               <dd className="mt-3 flex flex-wrap gap-2">
                 {project.services.map((s) => (
-                  <span key={s} className="border border-line px-3 py-1.5 text-sm text-paper/85">
+                  <span key={s} className="rounded-full border border-line px-3 py-1.5 text-sm text-paper/85">
                     {s}
                   </span>
                 ))}
@@ -169,7 +169,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
                 <dt className="label-caps text-mute">Built with</dt>
                 <dd className="mt-3 flex flex-wrap gap-2">
                   {project.tech.map((t) => (
-                    <span key={t} className="bg-white/[0.06] px-3 py-1.5 text-sm text-paper/85">
+                    <span key={t} className="rounded-full bg-white/[0.06] px-3 py-1.5 text-sm text-paper/85">
                       {t}
                     </span>
                   ))}
@@ -189,7 +189,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
             {project.palette && project.palette.length > 0 && (
               <div className="sm:col-span-2 lg:col-span-1">
                 <dt className="label-caps text-mute">Palette</dt>
-                <dd className="mt-3 flex overflow-hidden border border-white/10">
+                <dd className="mt-3 flex overflow-hidden rounded-2xl border border-white/10">
                   {project.palette.map((c) => (
                     <span key={c} className="flex h-16 flex-1 items-end p-2 text-[0.62rem] font-medium tracking-wide uppercase" style={{ background: c, color: luminance(c) > 0.5 ? "#080808" : "#ffffff" }}>
                       {c}
@@ -205,12 +205,12 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
               <p className="text-[clamp(1.3rem,2.2vw,1.85rem)] leading-[1.35] tracking-[-0.015em] text-paper">{project.overview}</p>
             </div>
             {project.challenge && project.solution && (
-              <div className="grid gap-10 md:grid-cols-2">
-                <div data-reveal>
+              <div className="grid gap-5 md:grid-cols-2">
+                <div data-reveal className="glass rounded-[24px] p-6 sm:p-7">
                   <h2 className="label-caps mb-4 text-mute">The challenge</h2>
                   <p className="text-paper/80">{project.challenge}</p>
                 </div>
-                <div data-reveal style={{ "--reveal-delay": "100ms" } as React.CSSProperties}>
+                <div data-reveal className="glass rounded-[24px] p-6 sm:p-7" style={{ "--reveal-delay": "100ms" } as React.CSSProperties}>
                   <h2 className="label-caps mb-4 text-mute">The solution</h2>
                   <p className="text-paper/80">{project.solution}</p>
                 </div>
@@ -222,7 +222,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
                 <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
                   {project.features.map((f) => (
                     <li key={f} className="flex gap-3 text-paper/80">
-                      <Check size={17} className="mt-1 shrink-0 text-white/40" aria-hidden />
+                      <Check size={17} className="mt-1 shrink-0 text-red" aria-hidden />
                       {f}
                     </li>
                   ))}
@@ -252,7 +252,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
                     ) : framed ? (
                       <PhoneFrame image={img} sizes="(min-width: 640px) 384px, 100vw" />
                     ) : (
-                      <div className="overflow-hidden bg-ink-3">
+                      <div className="overflow-hidden rounded-[22px] border border-white/10 bg-ink-3">
                         {img.video ? (
                           <MotionVideo image={{ ...img, video: img.video }} className="block h-auto w-full" />
                         ) : (
@@ -288,7 +288,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
               {next.title}
             </span>
           </span>
-          <span className="flex h-16 w-16 shrink-0 items-center justify-center border border-line transition-all duration-500 group-hover:rotate-45 group-hover:border-paper group-hover:bg-paper group-hover:text-ink md:h-24 md:w-24">
+          <span className="glass flex h-16 w-16 shrink-0 items-center justify-center rounded-full transition-all duration-500 group-hover:rotate-45 group-hover:border-paper group-hover:bg-paper group-hover:text-ink md:h-24 md:w-24">
             <ArrowUpRight aria-hidden />
           </span>
         </Link>

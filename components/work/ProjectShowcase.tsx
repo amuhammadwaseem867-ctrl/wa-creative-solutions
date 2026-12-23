@@ -5,6 +5,7 @@ import { workCategories, type Project } from "@/lib/projects";
 import { EmberLight } from "@/components/ui/Atmosphere";
 import { BrowserFrame, PhoneFrame } from "./Devices";
 import { MotionVideo } from "./MotionVideo";
+import { Tilt } from "@/components/premium/Tilt";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 const hostOf = (url: string) => url.replace(/^https?:\/\//, "").replace(/\/$/, "");
@@ -16,8 +17,10 @@ const hostOf = (url: string) => url.replace(/^https?:\/\//, "").replace(/\/$/, "
 export function ProjectStage({ project, sizes, priority }: { project: Project; sizes: string; priority?: boolean }) {
   const device = project.kind === "live" || !!project.scroll;
   return (
-    <div className="corners relative">
-      <div className={`relative isolate overflow-hidden border border-white/10 bg-[#060606] ${device ? "px-[7%] pt-[7%]" : ""}`}>
+    <Tilt className="rounded-[28px]">
+      <div
+        className={`relative isolate overflow-hidden rounded-[28px] border border-white/10 bg-[#060606] shadow-[0_40px_80px_-40px_rgb(0_0_0/0.9),inset_0_1px_0_rgb(255_255_255/0.08)] ${device ? "px-[7%] pt-[7%]" : ""}`}
+      >
         {device ? (
           <>
             <EmberLight soft className="h-[120%]" />
@@ -52,10 +55,10 @@ export function ProjectStage({ project, sizes, priority }: { project: Project; s
         <PhoneFrame
           image={project.mobile}
           sizes="(min-width: 1024px) 12vw, 22vw"
-          className="absolute right-[3%] -bottom-[7%] w-[19%] transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] group-hover:-translate-y-[4%]"
+          className="absolute right-[3%] -bottom-[7%] z-10 w-[19%] transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] [transform:translateZ(40px)] group-hover:-translate-y-[4%]"
         />
       )}
-    </div>
+    </Tilt>
   );
 }
 
@@ -77,7 +80,15 @@ export function ProjectShowcase({
   const fields = workCategories.filter((c) => project.categories.includes(c.id)).map((c) => c.label);
   const tags = (project.tech ?? project.services).slice(0, 5);
   return (
-    <article id={project.slug} className="grid scroll-mt-28 items-center gap-x-14 gap-y-12 lg:grid-cols-12">
+    <article id={project.slug} className="relative grid scroll-mt-28 items-center gap-x-14 gap-y-12 lg:grid-cols-12">
+      <span
+        aria-hidden
+        className={`text-outline pointer-events-none absolute -top-[0.42em] -z-10 hidden font-display text-[clamp(8rem,16vw,15rem)] leading-none font-bold opacity-[0.12] select-none lg:block ${
+          flip ? "left-[-2%]" : "right-[-2%]"
+        }`}
+      >
+        {pad(index + 1)}
+      </span>
       <Link
         href={`/work/${project.slug}`}
         className={`group block lg:col-span-8 ${flip ? "lg:order-2" : ""}`}
@@ -87,7 +98,7 @@ export function ProjectShowcase({
         <ProjectStage project={project} sizes="(min-width: 1024px) 60vw, 100vw" priority={priority} />
       </Link>
 
-      <div className={`lg:col-span-4 ${flip ? "lg:order-1" : ""}`} data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
+      <div className={`glass rounded-[28px] p-6 sm:p-8 lg:col-span-4 ${flip ? "lg:order-1" : ""}`} data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
         <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
           <span className="label-bracket flex items-center gap-2 text-white/60">
             <span className={`h-1.5 w-1.5 rounded-full ${live ? "bg-[#3ddc84]" : "bg-white/60"}`} aria-hidden />
@@ -106,7 +117,7 @@ export function ProjectShowcase({
         <p className="mt-5 text-white/60">{project.summary}</p>
         <ul className="mt-6 flex flex-wrap gap-1.5" aria-label={project.tech ? "Built with" : "Services"}>
           {tags.map((t) => (
-            <li key={t} className="border border-white/10 px-2.5 py-1 text-xs text-white/65">
+            <li key={t} className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-white/70">
               {t}
             </li>
           ))}
