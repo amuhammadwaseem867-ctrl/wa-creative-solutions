@@ -68,22 +68,19 @@ export function SiteHeader() {
             <Logo className="text-[1.05rem]" />
           </Link>
 
-          <nav aria-label="Primary" className="hidden lg:block">
-            <ul className="flex items-center gap-8">
-              {mainNav.map((item) => (
+          <nav aria-label="Primary" className="hidden xl:block">
+            <ul className="glass flex items-center gap-0.5 rounded-full bg-black/20 p-1">
+              {mainNav.map((item, i) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
-                    className="group relative py-2 text-[0.875rem] font-medium text-white/60 transition-colors hover:text-paper aria-[current=page]:text-paper"
+                    className="flex items-center gap-1.5 rounded-full px-3 py-2 text-[0.8rem] font-medium text-white/60 transition-[background-color,color] duration-300 hover:bg-white/[0.06] hover:text-paper aria-[current=page]:bg-white/[0.1] aria-[current=page]:text-paper 2xl:px-3.5"
                   >
+                    <span className="font-display text-[0.62rem] font-semibold text-[#ff6b4a]/80 tabular-nums" aria-hidden>
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
                     {item.label}
-                    <span
-                      className={`absolute -bottom-0.5 left-0 h-px bg-paper transition-all duration-300 ${
-                        isActive(item.href) ? "w-full" : "w-0 group-hover:w-full"
-                      }`}
-                      aria-hidden
-                    />
                   </Link>
                 </li>
               ))}
@@ -97,7 +94,7 @@ export function SiteHeader() {
             <button
               ref={toggleRef}
               type="button"
-              className="flex h-10 items-center gap-3 border border-white/15 px-4 text-sm font-medium text-paper lg:hidden"
+              className="flex h-10 items-center gap-3 border border-white/15 px-4 text-sm font-medium text-paper xl:hidden"
               aria-expanded={open}
               aria-controls="mobile-menu"
               onClick={() => setOpen((o) => !o)}
@@ -119,7 +116,7 @@ export function SiteHeader() {
             role="dialog"
             aria-modal="true"
             aria-label="Site menu"
-            className="fixed inset-0 z-40 isolate flex flex-col overflow-y-auto bg-black pt-[76px] lg:hidden"
+            className="fixed inset-0 z-40 isolate flex flex-col overflow-y-auto bg-black pt-[76px] xl:hidden"
             initial={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}
             animate={reduce ? { opacity: 1 } : { clipPath: "inset(0 0 0% 0)" }}
             exit={reduce ? { opacity: 0 } : { clipPath: "inset(0 0 100% 0)" }}

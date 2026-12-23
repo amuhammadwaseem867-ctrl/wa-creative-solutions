@@ -7,6 +7,9 @@ import { ProcessSection } from "@/components/home/ProcessSection";
 import { WhyUs } from "@/components/home/WhyUs";
 import { PricingPreview } from "@/components/home/PricingPreview";
 import { ContactCTA } from "@/components/home/ContactCTA";
+import { ServicesOrbit } from "@/components/premium/ServicesOrbit";
+import { KineticWords } from "@/components/premium/KineticWords";
+import { StudioValues } from "@/components/premium/StudioValues";
 
 export default function HomePage() {
   return (
@@ -14,8 +17,11 @@ export default function HomePage() {
       <Hero />
       <CapabilityMarquee />
       <Statement />
+      <ServicesOrbit />
       <ServicesPreview />
+      <KineticWords />
       <WorkPreview />
+      <StudioValues />
       <ProcessSection />
       <WhyUs />
       <PricingPreview />
