@@ -5,8 +5,8 @@ import { useEffect, useMemo, useRef, type MutableRefObject } from "react";
 import * as THREE from "three";
 
 export type SceneInput = {
-  /** Normalised pointer position, -1..1 */
-  pointer: MutableRefObject<{ x: number; y: number }>;
+  /** Normalised pointer position, -1..1 (window), plus lx/ly relative to the canvas and when it last moved. */
+  pointer: MutableRefObject<{ x: number; y: number; lx?: number; ly?: number; at?: number }>;
   /** Hero scroll progress, 0 (top) .. 1 (hero scrolled away) */
   scroll: MutableRefObject<number>;
 };
@@ -29,6 +29,8 @@ uniform float uIntro;
 uniform float uScatter;
 uniform float uSize;
 uniform float uPixelRatio;
+uniform vec2 uMouse;
+uniform float uTouch;
 attribute float aSeed;
 attribute float aSize;
 varying vec3 vColor;
@@ -51,7 +53,15 @@ void main() {
   // Scrolling away disperses the sphere.
   p *= 1.0 + uScatter * (0.2 + aSeed * 1.2);
 
-  vec4 mv = viewMatrix * modelMatrix * vec4(p, 1.0);
+  // The cursor parts the surface like a finger in water: points near it are pushed outward,
+  // with a ring of small ripples travelling away from the touch.
+  vec4 wp = modelMatrix * vec4(p, 1.0);
+  vec2 away = wp.xy - uMouse;
+  float dist = length(away);
+  float near = exp(-dist * dist * 2.4) * uTouch;
+  float ripple = sin(dist * 16.0 - uTime * 5.0) * exp(-dist * 2.2) * 0.035 * uTouch;
+  wp.xyz += normalize(vec3(away, 0.35)) * (near * 0.45 + ripple);
+  vec4 mv = viewMatrix * wp;
   gl_Position = projectionMatrix * mv;
 
   vec3 n = normalize(mat3(modelMatrix) * dir);
@@ -66,7 +76,7 @@ void main() {
   float twinkle = 0.62 + 0.38 * sin(uTime * (1.1 + aSeed * 2.4) + aSeed * 50.0);
   float spark = step(0.94, aSeed) * pow(max(0.0, sin(uTime * 1.9 + aSeed * 90.0)), 14.0) * 1.6;
 
-  vColor = col * (twinkle + spark) * facing;
+  vColor = col * (twinkle + spark) * facing * (1.0 + near * 1.4);
   vAlpha = e * (1.0 - uScatter * 0.65);
   gl_PointSize = uSize * aSize * uPixelRatio * (1.0 + spark * 0.5) / -mv.z;
 }
@@ -123,6 +133,8 @@ function Sphere({ pointer, scroll, quality, animate }: SceneInput & { quality: P
     uScatter: { value: 0 },
     uSize: { value: quality === "high" ? 11 : 14 },
     uPixelRatio: { value: 1 },
+    uMouse: { value: new THREE.Vector2(0, 0) },
+    uTouch: { value: 0 },
   });
 
   const geometry = useMemo(() => buildGeometry(quality === "high" ? 36000 : 12000), [quality]);
@@ -164,6 +176,17 @@ function Sphere({ pointer, scroll, quality, animate }: SceneInput & { quality: P
     g.rotation.y = THREE.MathUtils.damp(g.rotation.y, state.clock.elapsedTime * 0.07 + p.x * 0.35, 2.5, d);
     g.rotation.x = THREE.MathUtils.damp(g.rotation.x, 0.18 - p.y * 0.2, 2.5, d);
     g.position.y = THREE.MathUtils.damp(g.position.y, s * 0.6, 3, d);
+    // Gentle idle drift so the orb is never still, even without a mouse.
+    g.position.x = THREE.MathUtils.damp(g.position.x, Math.sin(state.clock.elapsedTime * 0.35) * 0.06, 2, d);
+
+    // Cursor in world units on the sphere's plane (camera at z 5.2, fov 35: half height ≈ 1.64).
+    const half = Math.tan(THREE.MathUtils.degToRad(35 / 2)) * 5.2;
+    const recent = p.at !== undefined && performance.now() - p.at < 1600 && p.lx !== undefined;
+    if (recent) {
+      u.uMouse.value.x = THREE.MathUtils.damp(u.uMouse.value.x, (p.lx ?? 0) * half, 8, d);
+      u.uMouse.value.y = THREE.MathUtils.damp(u.uMouse.value.y, -(p.ly ?? 0) * half + g.position.y, 8, d);
+    }
+    u.uTouch.value = THREE.MathUtils.damp(u.uTouch.value, recent ? 1 : 0, recent ? 6 : 1.5, d);
   });
 
   return (

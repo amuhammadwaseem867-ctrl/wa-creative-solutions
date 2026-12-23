@@ -1,13 +1,11 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { HeroVisual } from "@/components/three/HeroVisual";
-import { Monogram } from "@/components/brand/Logo";
-import { projects, workCategories } from "@/lib/projects";
+import { projects } from "@/lib/projects";
 import { site } from "@/lib/site";
 import { EmberLight, Spark } from "@/components/ui/Atmosphere";
 
 const d = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
-const pad = (n: number) => String(n).padStart(2, "0");
 
 /** Live builds named in the bottom strip, short display names, linked to their case studies. */
 const SHIPPED = [
@@ -19,30 +17,11 @@ const SHIPPED = [
   { slug: "alhaytham-school", name: "Al Haytham" },
 ].filter((s) => projects.some((p) => p.slug === s.slug));
 
-/**
- * Cycles through its items with CSS alone. Instances with the same item count stay in sync,
- * so the field label and its counter change together. Decorative: hidden from assistive tech.
- */
-function Cycle({ items }: { items: string[] }) {
-  return (
-    <span className="cycle" aria-hidden>
-      {items.map((t, i) => (
-        <span key={t} style={{ "--i": i } as React.CSSProperties}>
-          {t}
-        </span>
-      ))}
-    </span>
-  );
-}
-
-const fields = workCategories.map((c) => c.label);
-
 export function Hero() {
   return (
-    <section id="hero" className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-black">
-      {/* Light from above and star-field crosses */}
+    <section id="hero" className="relative isolate flex min-h-[100svh] flex-col overflow-hidden">
+      {/* Light from above and shooting stars; the page's water light shows through */}
       <EmberLight className="h-[92svh]" />
-      <div className="cross-grid absolute inset-0 -z-30" aria-hidden />
       <div className="absolute inset-0 -z-30" aria-hidden>
         {[
           [12, 24, 0],
@@ -54,8 +33,7 @@ export function Hero() {
           [6, 44, 2.2],
           [94, 27, 0.4],
         ].map(([x, y, delay]) => (
-          // Lower crosses would land on the stacked text on small screens.
-          <span key={`${x}-${y}`} className={`twinkle ${y > 32 ? "max-md:hidden" : ""}`} style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${delay}s` }} />
+          <span key={`${x}-${y}`} className="twinkle" style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${delay}s` }} />
         ))}
       </div>
       <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-b from-transparent to-ink" aria-hidden />
@@ -66,24 +44,11 @@ export function Hero() {
       </div>
 
       <div className="container-site flex flex-1 flex-col pt-[calc(76px+1.25rem)] pb-7 md:pb-9">
-        {/* Top labels */}
-        <div className="fade-up flex items-center justify-between gap-4 text-[0.7rem] font-medium tracking-[0.16em] text-white/45 uppercase" style={d(0)}>
-          <span className="flex items-center gap-2.5">
-            <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-red" aria-hidden />
-            [ {site.availability} ]
-          </span>
-          <span className="hidden sm:inline">[ Brand · Web · 3D · AI ]</span>
-        </div>
-
         <div className="min-h-[min(46svh,22rem)] flex-1 md:min-h-[30svh]" />
 
         {/* Headline + intro */}
         <div className="grid items-end gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_22rem]">
           <div>
-            <p className="fade-up mb-5 flex items-center gap-2 text-[0.7rem] font-medium tracking-[0.16em] text-white/50 uppercase" style={d(80)}>
-              <Cycle items={fields.map((f) => `[ ${f} ]`)} />
-              <span className="sr-only">{fields.join(", ")}</span>
-            </p>
             <h1 className="font-display text-[clamp(1.9rem,4.7vw,5rem)] leading-[1.1] font-semibold tracking-[0.005em] text-paper uppercase">
               <span className="rise block overflow-hidden pb-[0.04em]">
                 <span className="fade-tail" style={d(140)}>
@@ -105,15 +70,7 @@ export function Hero() {
           </div>
 
           <div className="fade-up lg:pb-2" style={d(520)}>
-            <div className="flex items-center justify-between border-b border-white/10 pb-4 text-white/55">
-              <span className="flex items-center gap-2 font-display text-lg font-medium">
-                ( <Monogram tone="white" className="h-[0.8em] w-auto" /> )
-              </span>
-              <span className="flex items-center gap-1.5 text-[0.7rem] font-medium tracking-[0.16em] tabular-nums">
-                <Cycle items={fields.map((_, i) => `[ ${pad(i + 1)} / ${pad(fields.length)} ]`)} />
-              </span>
-            </div>
-            <p className="mt-5 text-[0.95rem] leading-relaxed text-white/60">{site.statement}</p>
+            <p className="glass rounded-[22px] p-5 text-[0.95rem] leading-relaxed text-white/60">{site.statement}</p>
             <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-4">
               <Link href="/contact" className="btn btn-primary">
                 Start a project <ArrowUpRight size={16} aria-hidden />

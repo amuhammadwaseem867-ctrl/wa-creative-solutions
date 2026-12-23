@@ -25,9 +25,9 @@ function detectCapability(): { mode: Mode; quality: "high" | "low" } {
   return { mode: "3d", quality: small || weak ? "low" : "high" };
 }
 
-export function HeroVisual() {
+export function HeroVisual({ lite = false }: { lite?: boolean }) {
   const wrap = useRef<HTMLDivElement>(null);
-  const pointer = useRef({ x: 0, y: 0 });
+  const pointer = useRef<{ x: number; y: number; lx?: number; ly?: number; at?: number }>({ x: 0, y: 0 });
   const scroll = useRef(0);
   const [mode, setMode] = useState<Mode>("pending");
   const [quality, setQuality] = useState<"high" | "low">("low");
@@ -40,7 +40,7 @@ export function HeroVisual() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
     const decide = () => {
       const c = detectCapability();
-      setQuality(c.quality);
+      setQuality(lite ? "low" : c.quality);
       setAnimate(!reduce.matches);
       setMode(c.mode);
     };
@@ -53,24 +53,33 @@ export function HeroVisual() {
       if (hasIdle) window.cancelIdleCallback(id);
       else clearTimeout(id);
     };
-  }, []);
+  }, [lite]);
 
   // Pointer + scroll inputs (listened on window so the canvas never blocks clicks).
   useEffect(() => {
     if (mode !== "3d") return;
-    const fine = window.matchMedia("(pointer: fine)").matches;
     const onMove = (e: PointerEvent) => {
-      pointer.current = { x: (e.clientX / window.innerWidth) * 2 - 1, y: (e.clientY / window.innerHeight) * 2 - 1 };
+      const r = wrap.current?.getBoundingClientRect();
+      pointer.current = {
+        x: (e.clientX / window.innerWidth) * 2 - 1,
+        y: (e.clientY / window.innerHeight) * 2 - 1,
+        // Position over the orb's own box, for the local "touch" effect.
+        lx: r ? ((e.clientX - r.left) / r.width) * 2 - 1 : undefined,
+        ly: r ? ((e.clientY - r.top) / r.height) * 2 - 1 : undefined,
+        at: performance.now(),
+      };
     };
     const onScroll = () => {
       const h = wrap.current?.closest("section")?.offsetHeight ?? window.innerHeight;
       scroll.current = Math.min(1, Math.max(0, window.scrollY / h));
     };
-    if (fine) window.addEventListener("pointermove", onMove, { passive: true });
+    window.addEventListener("pointermove", onMove, { passive: true });
+    window.addEventListener("pointerdown", onMove, { passive: true });
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     return () => {
       window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerdown", onMove);
       window.removeEventListener("scroll", onScroll);
     };
   }, [mode]);

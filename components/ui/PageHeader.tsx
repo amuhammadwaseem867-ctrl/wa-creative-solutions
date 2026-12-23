@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { EmberLight, StarField } from "./Atmosphere";
-import { asset } from "@/lib/hosting";
+import { HeroVisual } from "@/components/three/HeroVisual";
 import { GlassShapes } from "@/components/premium/GlassShapes";
 
 type Props = {
@@ -27,18 +27,13 @@ export function PageHeader({ eyebrow, title, intro, children, ghost = eyebrow }:
       >
         {ghost}
       </p>
-      {/* eslint-disable-next-line @next/next/no-img-element -- decorative still; next/image adds nothing here */}
-      <img
-        src={asset("/hero/particle-sphere-sm.webp")}
-        alt=""
-        aria-hidden
-        width={760}
-        height={760}
-        fetchPriority="low"
-        decoding="async"
-        className="fade-up pointer-events-none absolute top-[-4%] right-[-30%] -z-10 w-[min(92vw,420px)] opacity-70 sm:right-[-6%] lg:right-[6%] lg:w-[400px] lg:opacity-90"
+      {/* The same live particle orb as the home page: it drifts and parts around the cursor. */}
+      <div
+        className="fade-up absolute top-[7%] right-[-30%] -z-10 aspect-square w-[min(92vw,440px)] opacity-80 sm:right-[-6%] lg:right-[4%] lg:w-[430px] lg:opacity-100"
         style={{ "--d": "300ms" } as React.CSSProperties}
-      />
+      >
+        <HeroVisual lite />
+      </div>
       <div className="container-site">
         <div className="mt-[clamp(3rem,9vw,7rem)] grid gap-10 lg:grid-cols-12 lg:items-end">
           <h1
