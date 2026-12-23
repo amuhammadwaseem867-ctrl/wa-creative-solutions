@@ -6,7 +6,7 @@ import { exampleFor, ServiceStage } from "./ServiceStage";
 import { serviceIcons } from "./serviceIcons";
 
 /** One service as a full showcase row: its proof on one side, scope and quote link on the other. */
-export function ServiceShowcase({ service, total, flip = false, priority }: { service: Service; total: number; flip?: boolean; priority?: boolean }) {
+export function ServiceShowcase({ service, flip = false, priority }: { service: Service; total?: number; flip?: boolean; priority?: boolean }) {
   const Icon = serviceIcons[service.id];
   const ex = exampleFor(service);
   const related = projectsForField(service.id as WorkCategory);
@@ -40,15 +40,12 @@ export function ServiceShowcase({ service, total, flip = false, priority }: { se
       </figure>
 
       <div className={`glass rounded-[28px] p-6 sm:p-9 lg:col-span-5 ${flip ? "lg:order-1" : ""}`} data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
-        <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
-          <span className="label-bracket flex items-center gap-2 text-white/60">
-            {Icon && <Icon size={14} aria-hidden />} Service
+        {Icon && (
+          <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-[#ff6b4a]" aria-hidden>
+            <Icon size={18} />
           </span>
-          <span className="font-display text-sm font-medium text-white/40 tabular-nums">
-            {service.index} / {String(total).padStart(2, "0")}
-          </span>
-        </div>
-        <h2 className="mt-7 font-display text-[clamp(1.75rem,2.4vw,2.45rem)] leading-[1.06] font-semibold tracking-[-0.02em] text-balance text-paper uppercase [overflow-wrap:anywhere]">{service.title}</h2>
+        )}
+        <h2 className="mt-6 font-display text-[clamp(1.75rem,2.4vw,2.45rem)] leading-[1.06] font-semibold tracking-[-0.02em] text-balance text-paper uppercase [overflow-wrap:anywhere]">{service.title}</h2>
         <p className="mt-5 text-lg text-white/75">{service.short}</p>
         <p className="mt-4 text-white/55">{service.description}</p>
 

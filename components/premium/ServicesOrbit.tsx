@@ -27,8 +27,7 @@ export function ServicesOrbit() {
       <GlassShapes />
       <div className="container-site grid items-center gap-16 lg:grid-cols-12">
         <div className="lg:col-span-5" data-reveal>
-          <p className="label-bracket">One studio</p>
-          <h2 id="orbit-title" className="font-display text-paper mt-6 text-[clamp(2.2rem,4.4vw,4rem)] leading-[1.02] font-semibold uppercase">
+          <h2 id="orbit-title" className="font-display text-paper text-[clamp(2.2rem,4.4vw,4rem)] leading-[1.02] font-semibold uppercase">
             Every discipline <span className="text-chrome">in one orbit</span>
           </h2>
           <p className="mt-6 max-w-md text-white/60">

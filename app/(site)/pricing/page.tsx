@@ -104,7 +104,6 @@ export default function PricingPage() {
       <section className="section-y" aria-labelledby="faq-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="label-bracket mb-5">FAQ</p>
             <h2 id="faq-title" className="text-title">
               Pricing questions, answered
             </h2>

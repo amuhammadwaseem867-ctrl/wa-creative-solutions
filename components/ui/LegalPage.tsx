@@ -9,7 +9,6 @@ export function LegalPage({ title, updated, children }: { title: string; updated
         <EmberLight x="70%" soft className="h-full" />
         <StarField />
         <div className="container-site">
-          <p className="label-bracket mb-6">Legal template</p>
           <h1 className="text-display">{title}</h1>
           <p className="label-bracket mt-6">Last updated: {updated}</p>
         </div>

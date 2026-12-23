@@ -11,14 +11,12 @@ type Props = {
   index?: string;
 };
 
-/** Section header: bracketed label, uppercase Montserrat heading, supporting paragraph. */
+/** Section header: uppercase Montserrat heading and a supporting paragraph. (The eyebrow is kept for page structure but not shown.) */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars -- eyebrow kept so callers needn't change
 export function SectionHeading({ eyebrow, title, intro, align = "center", className = "", as: Tag = "h2" }: Props) {
   const center = align === "center";
   return (
     <header className={`${center ? "mx-auto max-w-3xl text-center" : "max-w-2xl"} ${className}`}>
-      <p className="label-bracket mb-5" data-reveal>
-        {eyebrow}
-      </p>
       <Tag className="text-display" data-reveal style={{ "--reveal-delay": "60ms" } as React.CSSProperties}>
         {title}
       </Tag>

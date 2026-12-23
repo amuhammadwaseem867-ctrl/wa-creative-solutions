@@ -36,16 +36,15 @@ export function QuoteFlow() {
       <section id="quote" ref={formRef} className="section-y scroll-mt-16" aria-labelledby="quote-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="label-bracket mb-5">Custom quote</p>
             <h2 id="quote-title" className="text-title">
               Request a formal quote
             </h2>
             <p className="mt-6 text-mute">
-              Share your details, budget range, scope and timeline. We&apos;ll reply with questions or a written quote that lists deliverables,
-              milestones, revision rounds and exclusions.
+              Tap a few answers and leave your email. We&apos;ll reply with a written quote that lists deliverables, milestones, revision rounds
+              and exclusions.
             </p>
           </div>
-          <div className="card p-6 sm:p-8 lg:col-span-7 lg:col-start-6">
+          <div className="lg:col-span-7 lg:col-start-6">
             <InquiryForm prefill={prefill} submitLabel="Request quote" />
           </div>
         </div>

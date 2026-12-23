@@ -57,8 +57,7 @@ export function StudioValues() {
       <div className="container-site grid gap-6 lg:grid-cols-12">
         <div className="glass flex flex-col justify-between rounded-[28px] p-7 sm:p-9 lg:col-span-5" data-reveal>
           <p className="flex items-center gap-3 text-[0.7rem] font-medium tracking-[0.2em] text-white/55 uppercase">
-            {"//"} {site.shortName}
-            <span className="text-paper rounded-full border border-white/15 px-2.5 py-1 text-[0.62rem]">Remote studio</span>
+            <span className="text-paper rounded-full border border-white/15 px-2.5 py-1 text-[0.62rem]">Where we work</span>
           </p>
           <ul className="mt-10 space-y-6">
             {CITIES.map((c) => (

@@ -76,8 +76,7 @@ export function BriefDialog() {
       <div className="glass max-h-[min(92svh,920px)] overflow-y-auto rounded-[28px] bg-[#0c0a0a]/80 p-6 sm:p-10">
         <div className="flex items-start justify-between gap-6">
           <div>
-            <p className="label-bracket">Project brief</p>
-            <h2 id={`${uid}-title`} className="font-display text-paper mt-4 text-[clamp(1.8rem,3.4vw,2.6rem)] leading-[1.05] font-semibold">
+            <h2 id={`${uid}-title`} className="font-display text-paper text-[clamp(1.8rem,3.4vw,2.6rem)] leading-[1.05] font-semibold">
               Tell us what you&apos;re building
             </h2>
             <p className="mt-3 max-w-lg text-sm text-white/55">Thirty seconds. Your email app opens with the brief written out, ready to send.</p>

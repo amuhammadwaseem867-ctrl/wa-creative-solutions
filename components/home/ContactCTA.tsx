@@ -20,12 +20,9 @@ export function ContactCTA({ title = "Have something ambitious in mind?" }: { ti
                 [90, 64, 2.4],
               ]}
             />
-            <p className="label-bracket flex items-center justify-center gap-2.5">
-              <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-red" aria-hidden /> Accepting new projects
-            </p>
             <h2
               id="cta-title"
-              className="mx-auto mt-7 max-w-4xl font-display text-[clamp(2rem,5vw,4.4rem)] leading-[1.04] font-semibold text-paper uppercase"
+              className="mx-auto max-w-4xl font-display text-[clamp(2rem,5vw,4.4rem)] leading-[1.04] font-semibold text-paper uppercase"
             >
               <Spark className="spark mr-[0.25em] inline-block h-[0.95em] w-[0.95em] -translate-y-[0.08em] align-middle" />
               {title}

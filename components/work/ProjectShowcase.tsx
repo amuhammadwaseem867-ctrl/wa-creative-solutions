@@ -66,13 +66,13 @@ export function ProjectStage({ project, sizes, priority }: { project: Project; s
 export function ProjectShowcase({
   project,
   index,
-  total,
   flip = false,
   priority,
 }: {
   project: Project;
   index: number;
-  total: number;
+  /** Kept so callers needn't change; the counter is no longer shown. */
+  total?: number;
   flip?: boolean;
   priority?: boolean;
 }) {
@@ -99,16 +99,10 @@ export function ProjectShowcase({
       </Link>
 
       <div className={`glass rounded-[28px] p-6 sm:p-8 lg:col-span-4 ${flip ? "lg:order-1" : ""}`} data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
-        <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
-          <span className="label-bracket flex items-center gap-2 text-white/60">
-            <span className={`h-1.5 w-1.5 rounded-full ${live ? "bg-[#3ddc84]" : "bg-white/60"}`} aria-hidden />
-            {live ? "Live project" : "Concept project"}
-          </span>
-          <span className="font-display text-sm font-medium text-white/40 tabular-nums">
-            {pad(index + 1)} / {pad(total)}
-          </span>
-        </div>
-        <p className="mt-6 text-xs font-medium tracking-[0.14em] text-white/45 uppercase">{project.discipline}</p>
+        <p className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/[0.04] px-3 py-1 text-xs text-white/70">
+          <span className={`h-1.5 w-1.5 rounded-full ${live ? "bg-[#3ddc84]" : "bg-white/60"}`} aria-hidden />
+          {live ? "Live project" : "Concept project"}
+        </p>
         <h2 className="font-display text-paper mt-3 text-[clamp(1.9rem,2.4vw,2.7rem)] leading-[1.04] font-semibold tracking-[-0.02em] text-balance [overflow-wrap:anywhere]">
           <Link href={`/work/${project.slug}`} className="transition-colors hover:text-white/75">
             {project.title}

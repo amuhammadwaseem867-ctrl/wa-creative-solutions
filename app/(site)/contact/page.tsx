@@ -33,7 +33,7 @@ export default async function ContactPage({ searchParams }: PageProps<"/contact"
       <PageHeader
         eyebrow="Contact"
         title={<>Let&apos;s build <span className="text-chrome">what&apos;s next</span></>}
-        intro="Tell us about the project. The more context you share, the more useful our first reply will be."
+        intro="Tap three answers and leave your email. It takes less than a minute, and we reply within two business days."
       />
       <section className="section-y pt-4!" aria-label="Project inquiry">
         <div className="container-site grid gap-6 lg:grid-cols-12">
@@ -95,7 +95,7 @@ export default async function ContactPage({ searchParams }: PageProps<"/contact"
               </ul>
             </div>
           </aside>
-          <div className="card p-6 sm:p-8 lg:col-span-8">
+          <div className="lg:col-span-8">
             <InquiryForm prefill={prefill} />
           </div>
         </div>

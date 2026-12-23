@@ -115,7 +115,6 @@ export default async function RegionPage({ params }: PageProps<"/web-design-agen
 
       <section className="section-y" aria-labelledby="services-title">
         <div className="container-site">
-          <p className="label-bracket mb-5">What we do for {region.audience}</p>
           <h2 id="services-title" className="text-title max-w-3xl">
             Six services, one team
           </h2>
@@ -141,7 +140,6 @@ export default async function RegionPage({ params }: PageProps<"/web-design-agen
           <div className="container-site">
             <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
               <div>
-                <p className="label-bracket mb-5">Relevant work</p>
                 <h2 id="work-title" className="text-title max-w-3xl">
                   Built by us, live today
                 </h2>
@@ -164,7 +162,6 @@ export default async function RegionPage({ params }: PageProps<"/web-design-agen
       {guides.length > 0 && (
         <section className="section-y pb-0!" aria-labelledby="guides-title">
           <div className="container-site">
-            <p className="label-bracket mb-5">Guides</p>
             <h2 id="guides-title" className="text-title max-w-3xl">
               Worth reading first
             </h2>
@@ -186,7 +183,6 @@ export default async function RegionPage({ params }: PageProps<"/web-design-agen
       <section className="section-y" aria-labelledby="faq-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="label-bracket mb-5">FAQ</p>
             <h2 id="faq-title" className="text-title">
               Questions from {region.audience}
             </h2>

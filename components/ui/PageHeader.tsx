@@ -40,14 +40,7 @@ export function PageHeader({ eyebrow, title, intro, children, ghost = eyebrow }:
         style={{ "--d": "300ms" } as React.CSSProperties}
       />
       <div className="container-site">
-        <div className="fade-up flex items-center justify-between gap-4 text-white/50">
-          <p className="label-bracket">{eyebrow}</p>
-          <p className="glass hidden items-center gap-2.5 rounded-full px-4 py-2 text-[0.68rem] font-semibold tracking-[0.18em] text-white/70 uppercase sm:flex">
-            <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-[#3ddc84]" aria-hidden />
-            Brand · Web · 3D · AI
-          </p>
-        </div>
-        <div className="mt-[clamp(5rem,14vw,11rem)] grid gap-10 lg:grid-cols-12 lg:items-end">
+        <div className="mt-[clamp(3rem,9vw,7rem)] grid gap-10 lg:grid-cols-12 lg:items-end">
           <h1
             className="fade-up font-display text-[clamp(2.3rem,5.4vw,5.2rem)] leading-[1.04] font-semibold text-paper uppercase lg:col-span-8"
             style={{ "--d": "80ms" } as React.CSSProperties}
