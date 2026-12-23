@@ -53,6 +53,8 @@ export type Project = {
   /** Live projects: the home page on a phone. */
   mobile?: ProjectImage;
   liveUrl?: string;
+  /** The cover is already a composed board (e.g. phone screens), so show it without a browser frame. */
+  board?: boolean;
 };
 
 export const projects: Project[] = [...liveProjects, ...motionProjects, ...fieldProjects, ...conceptProjects];

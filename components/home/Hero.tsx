@@ -9,12 +9,13 @@ const d = (ms: number) => ({ "--d": `${ms}ms` }) as React.CSSProperties;
 
 /** Live builds named in the bottom strip, short display names, linked to their case studies. */
 const SHIPPED = [
+  { slug: "everpeak", name: "Everpeak" },
+  { slug: "sbs-it-hub", name: "SBS IT Hub" },
+  { slug: "evergreen", name: "Evergreen" },
+  { slug: "fitlytics", name: "FitLytics" },
   { slug: "restaurant-os", name: "RestaurantOS" },
   { slug: "zama-zama", name: "Zama Zama" },
-  { slug: "af7", name: "AF7" },
   { slug: "spirit", name: "Spirit" },
-  { slug: "nexframe-systems", name: "Nexframe" },
-  { slug: "alhaytham-school", name: "Al Haytham" },
 ].filter((s) => projects.some((p) => p.slug === s.slug));
 
 export function Hero() {

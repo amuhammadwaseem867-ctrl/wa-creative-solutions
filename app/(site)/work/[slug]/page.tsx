@@ -46,7 +46,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
   const fields = workCategories.filter((c) => project.categories.includes(c.id));
   const live = project.kind === "live";
   // Live builds and online demos have screenshots, shown in browser and phone frames.
-  const framed = live || !!project.scroll;
+  const framed = !project.board && (live || !!project.scroll);
   // The cover is already shown full-width above, so don't repeat it in the gallery.
   const gallery = project.gallery.filter((g) => g.src !== project.cover.src);
   const galleryRows = layoutGallery(gallery);

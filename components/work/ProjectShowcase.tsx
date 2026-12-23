@@ -15,7 +15,7 @@ const hostOf = (url: string) => url.replace(/^https?:\/\//, "").replace(/\/$/, "
  * home page on hover) with the phone view in front; concepts as their cover board.
  */
 export function ProjectStage({ project, sizes, priority }: { project: Project; sizes: string; priority?: boolean }) {
-  const device = project.kind === "live" || !!project.scroll;
+  const device = !project.board && (project.kind === "live" || !!project.scroll);
   return (
     <Tilt className="rounded-[28px]">
       <div

@@ -13,7 +13,7 @@ import { MotionVideo } from "@/components/work/MotionVideo";
  */
 const EXAMPLES: Record<string, { sites?: string[]; board?: { slug: string; file: string } }> = {
   "brand-identity": { board: { slug: "corvane", file: "02-mark.jpg" } },
-  web: { sites: ["spirit", "af7", "zama-zama"] },
+  web: { sites: ["everpeak", "sbs-it-hub", "fitlytics"] },
   ai: { sites: ["global-q-solutions"] },
   "3d-motion": { sites: ["af7-zipper-preloader", "nexframe-window-frame-preloader", "zama-zama-wheel-preloader"] },
   marketing: { board: { slug: "open-after-hours", file: "01-cover.jpg" } },

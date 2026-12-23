@@ -29,7 +29,7 @@ export default function WorkPage() {
         }
         intro={
           <>
-            {live} deployed builds, from storefronts and corporate sites to a restaurant SaaS and an ERP. Every screen is captured from the live
+            {live} deployed builds, from 3D real estate sites, storefronts and corporate sites to a restaurant SaaS and an ERP. Every screen is captured from the live
             site, and every project links to it. Concept work is labelled as such.
           </>
         }

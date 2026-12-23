@@ -10,8 +10,8 @@ import { ProjectShowcase } from "@/components/work/ProjectShowcase";
  * Curated homepage selection: two lead showcases, then four supporting projects
  * chosen to span the studio's fields. Slugs that don't exist are skipped.
  */
-const LEAD = ["spirit", "apparel-fastener"];
-const SUPPORTING = ["restaurant-os", "af7", "zama-zama", "corvane"];
+const LEAD = ["everpeak", "sbs-it-hub"];
+const SUPPORTING = ["evergreen", "fitlytics", "spirit", "restaurant-os"];
 
 const pick = (slugs: string[]) => slugs.map((s) => projects.find((p) => p.slug === s)).filter((p): p is Project => p !== undefined);
 
