@@ -175,7 +175,7 @@ export default function ArabicPage() {
               <details key={f.q} className="card group px-6">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-base font-bold text-paper sm:text-lg [&::-webkit-details-marker]:hidden">
                   {f.q}
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-white/10 text-lg transition-transform duration-300 group-open:rotate-45" aria-hidden>
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 text-lg transition-transform duration-300 group-open:rotate-45" aria-hidden>
                     +
                   </span>
                 </summary>
@@ -189,7 +189,7 @@ export default function ArabicPage() {
       <section className="pb-[clamp(4rem,8vw,7rem)]" aria-labelledby="cta">
         <div className="container-site">
           <div className="corners relative">
-            <div className="relative isolate overflow-hidden border border-white/10 bg-black px-6 py-20 text-center sm:px-14">
+            <div className="glass relative isolate overflow-hidden rounded-[32px] bg-black/60 px-6 py-20 text-center sm:px-14">
               <EmberLight className="h-[115%]" />
               <h2 id="cta" className="mx-auto max-w-3xl text-[clamp(1.8rem,4.4vw,3.6rem)] leading-[1.3] font-bold text-paper">
                 لديك مشروع في السعودية أو الإمارات؟

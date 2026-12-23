@@ -48,7 +48,7 @@ export function ServiceShowcase({ service, total, flip = false, priority }: { se
             {service.index} / {String(total).padStart(2, "0")}
           </span>
         </div>
-        <h2 className="mt-7 font-display text-[clamp(2rem,3.2vw,3.2rem)] leading-[1.04] font-semibold tracking-[-0.02em] text-paper uppercase">{service.title}</h2>
+        <h2 className="mt-7 font-display text-[clamp(1.75rem,2.4vw,2.45rem)] leading-[1.06] font-semibold tracking-[-0.02em] text-balance text-paper uppercase [overflow-wrap:anywhere]">{service.title}</h2>
         <p className="mt-5 text-lg text-white/75">{service.short}</p>
         <p className="mt-4 text-white/55">{service.description}</p>
 

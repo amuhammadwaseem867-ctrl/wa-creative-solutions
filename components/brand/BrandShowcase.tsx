@@ -5,7 +5,7 @@ import { LogoReveal } from "./LogoReveal";
 export function BrandShowcase() {
   return (
     <div className="grid gap-4 md:grid-cols-6">
-      <figure className="relative flex aspect-[4/3] items-center justify-center overflow-hidden border border-line bg-ink-2 md:col-span-4 md:row-span-2 md:aspect-auto md:min-h-[420px]">
+      <figure className="relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[28px] border border-line bg-ink-2 md:col-span-4 md:row-span-2 md:aspect-auto md:min-h-[420px]">
         <div className="grid-lines absolute inset-0 opacity-70" aria-hidden />
         <LogoReveal className="relative w-[34%] max-w-[230px]" delay={200} />
         <figcaption className="label-caps absolute bottom-5 left-5 text-mute">Hexagon mark · W and A share one stroke</figcaption>
@@ -21,7 +21,7 @@ export function BrandShowcase() {
       {(["accent", "accent-dark", "white", "black"] as const).map((tone) => (
         <figure
           key={tone}
-          className={`flex aspect-square flex-col items-center justify-center gap-3 border border-line md:col-span-3 lg:col-span-3 xl:col-span-3 ${
+          className={`flex aspect-square flex-col items-center justify-center gap-3 rounded-[24px] border border-line md:col-span-3 lg:col-span-3 xl:col-span-3 ${
             tone === "black" || tone === "accent-dark" ? "bg-paper-2" : "bg-ink"
           }`}
         >

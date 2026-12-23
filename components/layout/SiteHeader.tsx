@@ -94,7 +94,7 @@ export function SiteHeader() {
             <button
               ref={toggleRef}
               type="button"
-              className="flex h-10 items-center gap-3 border border-white/15 px-4 text-sm font-medium text-paper xl:hidden"
+              className="glass flex h-10 items-center gap-3 rounded-full border border-white/15 px-4 text-sm font-medium text-paper xl:hidden"
               aria-expanded={open}
               aria-controls="mobile-menu"
               onClick={() => setOpen((o) => !o)}
@@ -164,7 +164,7 @@ export function SiteHeader() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={s.label}
-                        className="flex h-9 w-9 items-center justify-center border border-white/10 text-white/70"
+                        className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/70"
                       >
                         <SocialIcon label={s.label} size={15} />
                       </a>

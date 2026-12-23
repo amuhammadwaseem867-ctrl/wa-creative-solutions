@@ -91,7 +91,7 @@ export default async function ArticlePage({ params }: PageProps<"/insights/[slug
             <ArrowLeft size={14} aria-hidden /> All insights
           </Link>
           <p className="label-caps mt-10 flex flex-wrap items-center gap-3 text-white/50">
-            <span className="border border-white/20 px-3 py-1 text-paper">{a.tag}</span>
+            <span className="rounded-full border border-white/20 px-3 py-1 text-paper">{a.tag}</span>
             <time dateTime={a.published}>{formatDate(a.published)}</time>
             <span>· {a.readMinutes} min read</span>
           </p>

@@ -16,7 +16,7 @@ export function LegalPage({ title, updated, children }: { title: string; updated
       </section>
       <section className="py-16 md:py-24">
         <div className="container-site">
-          <div className="mb-12 max-w-3xl border border-[#ff6b74]/30 bg-[#ff202d]/[0.07] p-5 text-sm text-white/80" role="note">
+          <div className="mb-12 max-w-3xl rounded-[20px] border border-[#ff6b74]/30 bg-[#ff202d]/[0.07] p-5 text-sm text-white/80" role="note">
             <strong>Template notice:</strong> This document is a starting template. It must be reviewed, ideally by a qualified legal
             professional, and adapted to the business&apos;s actual practices and applicable law before being relied upon.
           </div>

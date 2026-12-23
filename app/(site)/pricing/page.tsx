@@ -114,7 +114,7 @@ export default function PricingPage() {
               <details key={f.q} className="card group px-6">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 font-display text-base font-semibold text-paper sm:text-lg [&::-webkit-details-marker]:hidden">
                   {f.q}
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-white/10 text-lg transition-transform duration-300 group-open:rotate-45" aria-hidden>
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 text-lg transition-transform duration-300 group-open:rotate-45" aria-hidden>
                     +
                   </span>
                 </summary>

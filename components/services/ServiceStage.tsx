@@ -47,7 +47,7 @@ export function ServiceStage({ service, sizes, priority }: { service: Service; s
   if (ex.type === "board") {
     return (
       <div className="corners relative">
-        <div className="relative aspect-[16/10] overflow-hidden border border-white/10 bg-ink-3">
+        <div className="relative aspect-[16/10] overflow-hidden rounded-[28px] border border-white/10 bg-ink-3">
           {ex.image.video ? (
             <MotionVideo image={{ ...ex.image, video: ex.image.video }} className="absolute inset-0 h-full w-full object-cover" />
           ) : (
@@ -68,7 +68,7 @@ export function ServiceStage({ service, sizes, priority }: { service: Service; s
   if (ex.type === "visual") {
     return (
       <div className="corners relative">
-        <div className="relative isolate flex aspect-[16/10] items-center justify-center overflow-hidden border border-white/10 bg-[#060606] text-white/85">
+        <div className="relative isolate flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[28px] border border-white/10 bg-[#060606] text-white/85">
           <EmberLight soft className="h-[120%]" />
           <div className="cross-grid absolute inset-0 -z-30 opacity-60" aria-hidden />
           <ServiceVisual kind={service.visual} className="relative h-auto w-[62%]" />
@@ -80,7 +80,7 @@ export function ServiceStage({ service, sizes, priority }: { service: Service; s
   const [front, ...back] = ex.projects;
   return (
     <div className="corners relative">
-      <div className="relative isolate overflow-hidden border border-white/10 bg-[#060606] px-[9%] pt-[11%]">
+      <div className="relative isolate overflow-hidden rounded-[28px] border border-white/10 bg-[#060606] px-[9%] pt-[11%]">
         <EmberLight soft className="h-[120%]" />
         <div className="cross-grid absolute inset-0 -z-30 opacity-60" aria-hidden />
         {/* Further builds peek out behind the front window */}

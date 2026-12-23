@@ -33,7 +33,7 @@ export function SiteFooter() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={s.label}
-                    className="flex h-10 w-10 items-center justify-center border border-white/10 bg-white/[0.03] text-white/70 transition-colors hover:border-white/40 hover:text-paper"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-white/70 transition-colors hover:border-white/40 hover:text-paper"
                   >
                     <SocialIcon label={s.label} />
                   </a>

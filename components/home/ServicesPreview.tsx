@@ -47,12 +47,12 @@ export function ServicesPreview() {
                   </span>
                   <ul className="hidden flex-wrap gap-1.5 lg:flex">
                     {s.deliverables.slice(0, 4).map((d) => (
-                      <li key={d} className="border border-white/10 px-2.5 py-1 text-xs text-white/55">
+                      <li key={d} className="rounded-full border border-white/10 px-3 py-1 text-xs text-white/55">
                         {d}
                       </li>
                     ))}
                   </ul>
-                  <span className="relative block aspect-[16/10] overflow-hidden border border-white/10 bg-[#060606]">
+                  <span className="relative block aspect-[16/10] overflow-hidden rounded-[24px] border border-white/10 bg-[#060606]">
                     {thumb ? (
                       <Image
                         src={thumb.src}
@@ -66,7 +66,7 @@ export function ServicesPreview() {
                         <ServiceVisual kind={s.visual} className="h-auto w-[62%]" />
                       </span>
                     )}
-                    <span className="absolute right-2.5 bottom-2.5 flex h-9 w-9 items-center justify-center bg-paper text-ink opacity-0 transition-all duration-500 group-hover:opacity-100">
+                    <span className="absolute right-2.5 bottom-2.5 flex h-9 w-9 items-center justify-center rounded-full bg-paper text-ink opacity-0 transition-all duration-500 group-hover:opacity-100">
                       <ArrowUpRight size={16} aria-hidden />
                     </span>
                   </span>

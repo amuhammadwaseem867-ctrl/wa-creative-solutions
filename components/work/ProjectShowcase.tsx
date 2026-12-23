@@ -83,7 +83,7 @@ export function ProjectShowcase({
     <article id={project.slug} className="relative grid scroll-mt-28 items-center gap-x-14 gap-y-12 lg:grid-cols-12">
       <span
         aria-hidden
-        className={`text-outline pointer-events-none absolute -top-[0.42em] -z-10 hidden font-display text-[clamp(8rem,16vw,15rem)] leading-none font-bold opacity-[0.12] select-none lg:block ${
+        className={`text-outline pointer-events-none absolute -top-[0.42em] -z-10 hidden text-[clamp(8rem,16vw,15rem)] leading-none opacity-[0.12] select-none lg:block ${
           flip ? "left-[-2%]" : "right-[-2%]"
         }`}
       >
@@ -109,7 +109,7 @@ export function ProjectShowcase({
           </span>
         </div>
         <p className="mt-6 text-xs font-medium tracking-[0.14em] text-white/45 uppercase">{project.discipline}</p>
-        <h2 className="font-display text-paper mt-3 text-[clamp(2.1rem,2.9vw,3.3rem)] leading-[1.02] font-semibold tracking-[-0.02em]">
+        <h2 className="font-display text-paper mt-3 text-[clamp(1.9rem,2.4vw,2.7rem)] leading-[1.04] font-semibold tracking-[-0.02em] text-balance [overflow-wrap:anywhere]">
           <Link href={`/work/${project.slug}`} className="transition-colors hover:text-white/75">
             {project.title}
           </Link>

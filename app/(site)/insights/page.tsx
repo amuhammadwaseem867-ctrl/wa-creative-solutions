@@ -35,7 +35,7 @@ export default function InsightsPage() {
               <li key={a.slug} className={i === 0 ? "md:col-span-2" : ""} data-reveal>
                 <Link href={`/insights/${a.slug}`} className="card card-hover group flex h-full flex-col p-7 sm:p-9">
                   <span className="label-caps flex flex-wrap items-center gap-3 text-white/45">
-                    <span className="border border-white/15 px-2.5 py-1 text-white/75">{a.tag}</span>
+                    <span className="rounded-full border border-white/15 px-3 py-1 text-white/75">{a.tag}</span>
                     <time dateTime={a.published}>{formatDate(a.published)}</time>
                     <span>· {a.readMinutes} min</span>
                   </span>

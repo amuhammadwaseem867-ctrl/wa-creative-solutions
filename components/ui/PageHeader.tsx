@@ -22,7 +22,7 @@ export function PageHeader({ eyebrow, title, intro, children, ghost = eyebrow }:
       {/* The page name as a giant outline word, drifting behind the title */}
       <p
         aria-hidden
-        className="text-outline pointer-events-none absolute bottom-[-0.18em] left-1/2 -z-10 -translate-x-1/2 font-display text-[clamp(5rem,19vw,17rem)] leading-none font-bold whitespace-nowrap uppercase opacity-[0.1] select-none"
+        className="text-outline pointer-events-none absolute bottom-[-0.18em] left-1/2 -z-10 -translate-x-1/2 text-[clamp(5rem,19vw,17rem)] leading-none whitespace-nowrap uppercase opacity-[0.1] select-none"
         style={{ whiteSpace: "nowrap" }}
       >
         {ghost}

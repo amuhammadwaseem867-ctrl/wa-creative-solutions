@@ -28,6 +28,15 @@ const sans = localFont({
   fallback: ["system-ui", "sans-serif"],
 });
 
+/** Bold Montserrat with its overlapping letter shapes merged, so outlined (stroked) words show one clean edge. */
+const outline = localFont({
+  src: "./fonts/montserrat-latin-700-outline.woff2",
+  weight: "700",
+  display: "swap",
+  preload: false,
+  variable: "--font-outline",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
@@ -90,7 +99,7 @@ const organizationJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${sans.variable} ${outline.variable}`} suppressHydrationWarning>
       <head>
         {/* Marks JS as available so scroll-reveal styles only apply when they can resolve. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
