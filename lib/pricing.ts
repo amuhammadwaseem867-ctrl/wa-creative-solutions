@@ -35,10 +35,10 @@ export const packages: Package[] = [
     startingAt: 199,
     audience: "For individuals and small businesses establishing a professional presence.",
     includes: [
-      "One-page landing website or a small defined design assignment",
+      "One page landing website or a small defined design assignment",
       "Responsive design for an included landing page",
       "Essential contact section",
-      "Basic on-page SEO setup for websites",
+      "Basic on page SEO setup for websites",
       "Two revision rounds",
       "Clearly defined delivery scope",
       "Project handover",
@@ -53,10 +53,10 @@ export const packages: Package[] = [
     startingAt: 699,
     audience: "For growing businesses ready to build a stronger digital identity.",
     includes: [
-      "Multi-section or small multi-page website within an agreed scope",
+      "Multi section or small multipage website within an agreed scope",
       "Custom UI/UX direction",
       "Responsive layouts",
-      "Brand-aligned visual system",
+      "Brand aligned visual system",
       "Contact form integration",
       "Basic technical SEO setup",
       "Performance optimisation",
@@ -74,7 +74,7 @@ export const packages: Package[] = [
     startingAt: 1499,
     audience: "For ambitious brands seeking a distinctive digital experience.",
     includes: [
-      "Custom multi-page website",
+      "Custom multipage website",
       "Advanced visual direction",
       "Selected 3D or motion elements",
       "Advanced interactions",
@@ -93,7 +93,7 @@ export const packages: Package[] = [
     name: "Creative Technology / Enterprise",
     startingAt: null,
     audience:
-      "For complex websites, e-commerce, custom applications, AI integrations, CGI campaigns and ongoing creative partnerships.",
+      "For complex websites, ecommerce, custom applications, AI integrations, CGI campaigns and ongoing creative partnerships.",
     includes: [
       "Discovery and technical scoping",
       "Custom design and development",
@@ -111,11 +111,11 @@ export const packages: Package[] = [
 
 /** Rows for the comparison table: which packages include each capability. */
 export const comparisonRows: { label: string; values: Record<Package["id"], string | boolean> }[] = [
-  { label: "Scope", values: { starter: "1 page / small task", professional: "Small multi-page", premium: "Custom multi-page", enterprise: "Scoped together" } },
+  { label: "Scope", values: { starter: "1 page / small task", professional: "Small multipage", premium: "Custom multipage", enterprise: "Scoped together" } },
   { label: "Responsive design", values: { starter: true, professional: true, premium: true, enterprise: true } },
   { label: "Custom UI/UX direction", values: { starter: false, professional: true, premium: true, enterprise: true } },
   { label: "Contact form integration", values: { starter: "Contact section", professional: true, premium: true, enterprise: true } },
-  { label: "SEO setup", values: { starter: "Basic on-page", professional: "Basic technical", premium: "Technical foundations", enterprise: "As scoped" } },
+  { label: "SEO setup", values: { starter: "Basic on page", professional: "Basic technical", premium: "Technical foundations", enterprise: "As scoped" } },
   { label: "3D or motion elements", values: { starter: false, professional: false, premium: "Selected", enterprise: "Advanced" } },
   { label: "Analytics integration", values: { starter: false, professional: false, premium: "If access supplied", enterprise: "As scoped" } },
   { label: "AI integrations", values: { starter: false, professional: false, premium: false, enterprise: "Optional" } },
@@ -126,7 +126,7 @@ export const comparisonRows: { label: string; values: Record<Package["id"], stri
 export const pricingPolicies = {
   excluded: [
     "Hosting and domain registration",
-    "Third-party subscriptions (CMS, e-commerce platforms, plugins, email services)",
+    "Third party subscriptions (CMS, ecommerce platforms, plugins, email services)",
     "Paid stock photography, video, fonts or 3D assets",
     "External API usage costs (including AI model usage)",
     "Copywriting and translation unless agreed in the scope",
@@ -164,9 +164,9 @@ export type Option = { id: string; label: string; price: number; hint?: string }
 
 export const estimatorConfig = {
   projectTypes: [
-    { id: "landing", label: "Landing page", description: "Single high-impact page", base: 199, unitLabel: "sections", includedUnits: 5, perExtraUnit: 40, minUnits: 1, maxUnits: 12, allowsAddons: true },
-    { id: "business", label: "Business website", description: "Multi-page company site", base: 699, unitLabel: "pages", includedUnits: 5, perExtraUnit: 90, minUnits: 1, maxUnits: 30, allowsAddons: true },
-    { id: "ecommerce", label: "E-commerce", description: "Online store & product pages", base: 1499, unitLabel: "page templates", includedUnits: 6, perExtraUnit: 120, minUnits: 3, maxUnits: 25, allowsAddons: true },
+    { id: "landing", label: "Landing page", description: "Single high impact page", base: 199, unitLabel: "sections", includedUnits: 5, perExtraUnit: 40, minUnits: 1, maxUnits: 12, allowsAddons: true },
+    { id: "business", label: "Business website", description: "Multipage company site", base: 699, unitLabel: "pages", includedUnits: 5, perExtraUnit: 90, minUnits: 1, maxUnits: 30, allowsAddons: true },
+    { id: "ecommerce", label: "Ecommerce", description: "Online store & product pages", base: 1499, unitLabel: "page templates", includedUnits: 6, perExtraUnit: 120, minUnits: 3, maxUnits: 25, allowsAddons: true },
     { id: "webapp", label: "Web application", description: "Custom Next.js product", base: 2500, unitLabel: "core screens", includedUnits: 6, perExtraUnit: 180, minUnits: 3, maxUnits: 40, allowsAddons: true },
     { id: "brand", label: "Brand identity", description: "Logo & identity system", base: 299, unitLabel: "brand applications", includedUnits: 3, perExtraUnit: 45, minUnits: 1, maxUnits: 20, allowsAddons: false },
     { id: "cgi", label: "3D / CGI visuals", description: "Product renders or animation", base: 349, unitLabel: "renders or shots", includedUnits: 2, perExtraUnit: 120, minUnits: 1, maxUnits: 30, allowsAddons: false },

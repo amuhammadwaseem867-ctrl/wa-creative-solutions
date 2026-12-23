@@ -23,9 +23,9 @@ const principleIcons = [Target, Gauge, Handshake, Users];
 
 const capabilityGroups = [
   { icon: Palette, title: "Creative", items: ["Brand strategy", "Identity systems", "Art direction", "Editorial & campaign design"] },
-  { icon: Code2, title: "Digital", items: ["UI/UX design", "Next.js & React", "E-commerce", "Performance & SEO foundations"] },
+  { icon: Code2, title: "Digital", items: ["UI/UX design", "Next.js & React", "Ecommerce", "Performance & SEO foundations"] },
   { icon: Box, title: "Immersive", items: ["3D & CGI", "Motion design", "WebGL / Three.js", "Logo animation"] },
-  { icon: Sparkles, title: "Intelligent", items: ["AI-assisted workflows", "Chat assistants", "Automation consulting", "Customer experience"] },
+  { icon: Sparkles, title: "Intelligent", items: ["AI assisted workflows", "Chat assistants", "Automation consulting", "Customer experience"] },
 ];
 
 export default function AboutPage() {
@@ -119,7 +119,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="The mark"
             title={<span id="mark-title">A logo built like our work</span>}
-            intro="Two blades frame a precision-cut A: the W and the A held in one geometric construction. It works at 16 pixels, in one colour, on any surface."
+            intro="Two blades frame a precision cut A: the W and the A held in one geometric construction. It works at 16 pixels, in one colour, on any surface."
           />
           <div className="mt-14">
             <BrandShowcase />

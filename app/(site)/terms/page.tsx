@@ -37,9 +37,9 @@ export default function TermsPage() {
       <h2>4. Payment</h2>
       <ul>
         <li>Projects typically require a deposit before work begins, with the balance due at agreed milestones or before final handover. [Set your standard split, e.g. 50/50.]</li>
-        <li>Invoices are payable within [X] days of issue. [Define late-payment terms.]</li>
+        <li>Invoices are payable within [X] days of issue. [Define late payment terms.]</li>
         <li>
-          Third-party costs, including {pricingPolicies.excluded.slice(0, 4).join(", ").toLowerCase()}, are your responsibility unless
+          Third party costs, including {pricingPolicies.excluded.slice(0, 4).join(", ").toLowerCase()}, are your responsibility unless
           explicitly included in the quote.
         </li>
         <li>Recurring services such as maintenance are billed separately and only if you opt in.</li>
@@ -57,23 +57,23 @@ export default function TermsPage() {
       <ul>
         <li>On receipt of full payment, ownership of the final approved deliverables transfers to you.</li>
         <li>
-          Third-party assets (fonts, stock media, plugins, libraries, 3D assets) remain subject to their own licences, which may require you to
+          Third party assets (fonts, stock media, plugins, libraries, 3D assets) remain subject to their own licences, which may require you to
           hold your own licence.
         </li>
-        <li>Unused concepts, drafts and our pre-existing tools, code libraries and know-how remain our property.</li>
+        <li>Unused concepts, drafts and our existing tools, code libraries and expertise remain our property.</li>
         <li>Unless agreed otherwise in writing, we may show completed work in our portfolio after launch. [Confirm or remove.]</li>
       </ul>
 
-      <h2>7. AI-assisted work</h2>
+      <h2>7. AI assisted work</h2>
       <p>
-        Where AI tools are used in a project, we review outputs for quality and suitability. We will tell you when AI-generated assets form
+        Where AI tools are used in a project, we review outputs for quality and suitability. We will tell you when AI generated assets form
         part of a deliverable. [Adapt to your actual practice.]
       </p>
 
       <h2>8. Launch and support</h2>
       <p>
-        We support the launch process described in the scope. Hosting, domains and third-party platforms are operated by their providers, and
-        we are not responsible for their outages or changes. Post-launch support is limited to what is included in the quote or a separate
+        We support the launch process described in the scope. Hosting, domains and third party platforms are operated by their providers, and
+        we are not responsible for their outages or changes. After launch support is limited to what is included in the quote or a separate
         maintenance plan.
       </p>
 

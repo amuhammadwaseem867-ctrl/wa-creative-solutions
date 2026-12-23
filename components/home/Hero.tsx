@@ -16,7 +16,7 @@ const SHIPPED = [
   { slug: "af7", name: "AF7" },
   { slug: "spirit", name: "Spirit" },
   { slug: "nexframe-systems", name: "Nexframe" },
-  { slug: "alhaytham-school", name: "Al-Haytham" },
+  { slug: "alhaytham-school", name: "Al Haytham" },
 ].filter((s) => projects.some((p) => p.slug === s.slug));
 
 /**

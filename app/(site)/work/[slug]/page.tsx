@@ -142,7 +142,7 @@ export default async function CaseStudyPage({ params }: PageProps<"/work/[slug]"
           <dl className="glass grid content-start gap-8 rounded-[28px] p-6 sm:grid-cols-2 sm:p-8 lg:col-span-4 lg:grid-cols-1">
             <div>
               <dt className="label-caps text-mute">Type</dt>
-              <dd className="mt-2">{live ? "Live, deployed build" : project.liveUrl ? "Concept, online as a demo (no client)" : "Self-initiated concept (no client)"}</dd>
+              <dd className="mt-2">{live ? "Live, deployed build" : project.liveUrl ? "Concept, online as a demo (no client)" : "Self initiated concept (no client)"}</dd>
             </div>
             <div>
               <dt className="label-caps text-mute">{fields.length > 1 ? "Fields" : "Field"}</dt>

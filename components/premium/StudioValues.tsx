@@ -71,7 +71,7 @@ export function StudioValues() {
                   className="font-display text-paper text-[clamp(2.2rem,4vw,3.2rem)] leading-none font-semibold tabular-nums"
                   suppressHydrationWarning
                 >
-                  {now ? now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: c.zone }) : "--:--"}
+                  {now ? now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: c.zone }) : "00:00"}
                 </span>
               </li>
             ))}

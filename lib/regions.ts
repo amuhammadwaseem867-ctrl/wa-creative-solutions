@@ -30,7 +30,7 @@ export const regions: Region[] = [
     audience: "US businesses",
     title: "Web Design & Next.js Agency for US Businesses",
     description:
-      "Custom websites, Next.js development, branding and e-commerce for US businesses, built remotely by WA Creative Solution with fixed quotes in USD.",
+      "Custom websites, Next.js development, branding and ecommerce for US businesses, built remotely by WA Creative Solution with fixed quotes in USD.",
     h1: "Web design and development for US businesses",
     intro:
       "We design and build fast, custom websites, online stores and web apps for businesses across the United States, working remotely from Pakistan. You get senior design and Next.js engineering, a fixed quote in US dollars, and a working preview link you can click through at every stage.",
@@ -41,8 +41,8 @@ export const regions: Region[] = [
     needs: [
       { title: "Accessible by default", body: "We build to WCAG 2.2 AA: real headings, labelled forms, keyboard navigation and contrast that passes. It is good practice, and it lowers the risk of the accessibility complaints US sites increasingly face." },
       { title: "Payments and bookings", body: "Stripe checkouts and subscriptions, booking forms and lead capture that lands in your inbox. RestaurantOS, one of our builds, bills each branch through Stripe with verified webhooks." },
-      { title: "Speed that helps you rank", body: "Next.js pages that render on the server, images in modern formats and no page-builder bloat, so your site passes Core Web Vitals on a phone." },
-      { title: "Search-ready from launch", body: "Titles, descriptions, structured data, a sitemap and clean URLs are part of every build, so Google can understand each page from day one." },
+      { title: "Speed that helps you rank", body: "Next.js pages that render on the server, images in modern formats and no page builder bloat, so your site passes Core Web Vitals on a phone." },
+      { title: "Search ready from launch", body: "Titles, descriptions, structured data, a sitemap and clean URLs are part of every build, so Google can understand each page from day one." },
     ],
     work: ["restaurant-os", "spirit", "zama-zama"],
     faq: [
@@ -67,9 +67,9 @@ export const regions: Region[] = [
       body: "Pakistan is 4 to 5 hours ahead of the UK. Our afternoon is your morning, so calls, reviews and quick fixes happen within your working day rather than overnight.",
     },
     needs: [
-      { title: "UK GDPR and cookies", body: "Contact forms that ask only for what they need, a plain-English privacy notice and analytics that do not drop advertising cookies, so a consent banner is often not needed at all." },
+      { title: "UK GDPR and cookies", body: "Contact forms that ask only for what they need, a plain English privacy notice and analytics that do not drop advertising cookies, so a consent banner is often not needed at all." },
       { title: "A brand that holds together", body: "Logo, colour, type and templates designed as one system, so your website, invoices, vans and social posts look like the same company." },
-      { title: "Accessible and fast", body: "Built to WCAG 2.2 AA, with server-rendered pages that load quickly on 4G. Public-sector suppliers and larger customers increasingly ask for both." },
+      { title: "Accessible and fast", body: "Built to WCAG 2.2 AA, with server rendered pages that load quickly on 4G. Public sector suppliers and larger customers increasingly ask for both." },
       { title: "Local search", body: "Pages for each service and area you cover, consistent business details and structured data, ready to pair with your Google Business Profile." },
     ],
     work: ["apparel-fastener", "spirit", "corvane"],
@@ -88,22 +88,22 @@ export const regions: Region[] = [
       "GDPR-aware, accessible websites, multilingual Next.js builds and brand identity for businesses across Europe, from a remote studio with fixed quotes.",
     h1: "Websites and brands for businesses across Europe",
     intro:
-      "We work with European companies that want a website built properly: accessible, privacy-aware, fast, and ready for more than one language. The studio is remote and based in Pakistan, three to four hours ahead of Central Europe, which keeps our days well aligned.",
+      "We work with European companies that want a website built properly: accessible, privacy aware, fast, and ready for more than one language. The studio is remote and based in Pakistan, three to four hours ahead of Central Europe, which keeps our days well aligned.",
     overlap: {
       label: "A shared working morning",
       body: "Pakistan is 3 to 4 hours ahead of Central European Time and 2 to 3 ahead of Eastern Europe. Your mornings fall in our afternoons, so most questions are answered the same day.",
     },
     needs: [
       { title: "Ready for the European Accessibility Act", body: "The EAA has applied to many online shops and digital services since June 2025. We build to WCAG 2.2 AA, test with a keyboard and screen reader, and document what we checked." },
-      { title: "GDPR from the first line", body: "Minimal forms, privacy-friendly analytics, no third-party trackers by default and fonts served from your own domain, so visitor data stays where it should." },
+      { title: "GDPR from the first line", body: "Minimal forms, privacy friendly analytics, no third party trackers by default and fonts served from your own domain, so visitor data stays where it should." },
       { title: "More than one language", body: "Next.js sites with proper language versions, hreflang tags and translated metadata, so each market finds the right page in search." },
-      { title: "E-commerce that performs", body: "Fast product pages, clear checkout paths and structured product data, built for conversion rather than plugins." },
+      { title: "Ecommerce that performs", body: "Fast product pages, clear checkout paths and structured product data, built for conversion rather than plugins." },
     ],
     work: ["spirit", "af7", "nexframe-systems"],
     faq: [
       { q: "Can you build a multilingual website?", a: "Yes. We build each language as its own set of pages with translated titles and descriptions and hreflang tags. You supply or approve the translations; we build them in." },
-      { q: "How do you handle GDPR?", a: "We collect only the data a form needs, avoid advertising trackers, self-host fonts and write a clear privacy notice with you. Final legal responsibility stays with your business." },
-      { q: "Do you work with agencies as a white-label partner?", a: "Yes. We can design and build under your brand for your clients, with your agency's process and review steps." },
+      { q: "How do you handle GDPR?", a: "We collect only the data a form needs, avoid advertising trackers, self host fonts and write a clear privacy notice with you. Final legal responsibility stays with your business." },
+      { q: "Do you work with agencies as a white label partner?", a: "Yes. We can design and build under your brand for your clients, with your agency's process and review steps." },
     ],
   },
   {
@@ -112,7 +112,7 @@ export const regions: Region[] = [
     audience: "Saudi businesses",
     title: "Web Design & Development Agency for Saudi Arabia",
     description:
-      "Bilingual Arabic-English websites, e-commerce, branding and Next.js development for businesses in Riyadh, Jeddah and across Saudi Arabia.",
+      "Bilingual Arabic and English websites, ecommerce, branding and Next.js development for businesses in Riyadh, Jeddah and across Saudi Arabia.",
     h1: "Web design and development for Saudi businesses",
     intro:
       "We design and build websites, online stores and brand identities for businesses in Riyadh, Jeddah, Dammam and across the Kingdom. Pakistan is only two hours ahead of Saudi Arabia, so we work through your day with you, and we build for how Saudi customers actually buy: on a phone, often over WhatsApp.",
@@ -121,14 +121,14 @@ export const regions: Region[] = [
       body: "Pakistan is 2 hours ahead of Riyadh. Our working hours cover almost all of yours, and four of your five working days (Sunday to Thursday) are also ours, so projects move quickly.",
     },
     needs: [
-      { title: "Arabic and English, done properly", body: "Bilingual sites with a true right-to-left Arabic layout, Arabic typography and separate, translated pages for search, rather than a translation widget." },
-      { title: "Ordering on WhatsApp", body: "Product and menu pages that send a ready-made order to your WhatsApp, the way BR9 Cafe and CellCraft take orders, alongside or instead of a full checkout." },
+      { title: "Arabic and English, done properly", body: "Bilingual sites with a true right to left Arabic layout, Arabic typography and separate, translated pages for search, rather than a translation widget." },
+      { title: "Ordering on WhatsApp", body: "Product and menu pages that send a ready made order to your WhatsApp, the way BR9 Cafe and CellCraft take orders, alongside or instead of a full checkout." },
       { title: "Brands for a growing market", body: "Identity systems that work in Arabic and Latin script, on signage, packaging and social media." },
       { title: "Data handled with care", body: "Forms and analytics designed around Saudi Arabia's Personal Data Protection Law: collect what you need, explain why, and keep it secure." },
     ],
     work: ["br9-cafe", "cellcraft", "restaurant-os"],
     faq: [
-      { q: "Can you build an Arabic website?", a: "Yes. We build bilingual Arabic and English sites with a right-to-left layout for Arabic, suitable Arabic fonts and separate pages for each language so both rank in search. You supply or approve the Arabic copy." },
+      { q: "Can you build an Arabic website?", a: "Yes. We build bilingual Arabic and English sites with a right to left layout for Arabic, suitable Arabic fonts and separate pages for each language so both rank in search. You supply or approve the Arabic copy." },
       { q: "Do you work with Saudi working days?", a: "We work Monday to Friday, two hours ahead of Riyadh, so we share four of your five working days (Monday to Thursday). Messages sent on a Sunday are answered first thing on Monday." },
       { q: "How are projects priced?", a: "Quotes are in US dollars and fixed for the agreed scope. Our pricing page lists illustrative starting prices for each package." },
     ],
@@ -139,7 +139,7 @@ export const regions: Region[] = [
     audience: "UAE businesses",
     title: "Web Design & Branding Agency for Dubai and the UAE",
     description:
-      "Premium websites, bilingual Arabic-English builds, e-commerce and brand identity for businesses in Dubai, Abu Dhabi and across the UAE.",
+      "Premium websites, bilingual Arabic and English builds, ecommerce and brand identity for businesses in Dubai, Abu Dhabi and across the UAE.",
     h1: "Web design and branding for Dubai and the UAE",
     intro:
       "We design premium websites, online stores and brand identities for businesses in Dubai, Abu Dhabi and Sharjah. The UAE market expects polish, so our work leads with art direction, motion and fast, bilingual pages. Pakistan is just one hour ahead of the UAE, so we work your hours.",
@@ -148,15 +148,15 @@ export const regions: Region[] = [
       body: "Pakistan is 1 hour ahead of the UAE. Calls, reviews and fixes happen in real time, Monday to Friday.",
     },
     needs: [
-      { title: "Premium, motion-led design", body: "Scroll motion, 3D and editorial layouts like Apparel Fastener and SPIRIT, built so they stay fast on a phone." },
-      { title: "Arabic and English", body: "Right-to-left Arabic layouts and separate language pages, so you rank for searches in both languages." },
+      { title: "Premium, motion led design", body: "Scroll motion, 3D and editorial layouts like Apparel Fastener and SPIRIT, built so they stay fast on a phone." },
+      { title: "Arabic and English", body: "Right to left Arabic layouts and separate language pages, so you rank for searches in both languages." },
       { title: "WhatsApp and lead capture", body: "Enquiry flows that reach your team on WhatsApp or email immediately, with the details you need to reply." },
       { title: "Brand systems", body: "Logos and identities designed to work across signage, social media and print, in both scripts." },
     ],
     work: ["apparel-fastener", "spirit", "cellcraft"],
     faq: [
       { q: "Do you have an office in Dubai?", a: "No. We are a remote studio based in Rawalpindi, Pakistan, one hour ahead of the UAE. We meet by video call and share a live preview link at every stage." },
-      { q: "Can you build a bilingual website?", a: "Yes. Arabic and English, with a proper right-to-left layout and translated metadata for search." },
+      { q: "Can you build a bilingual website?", a: "Yes. Arabic and English, with a proper right to left layout and translated metadata for search." },
     ],
   },
   {
@@ -176,13 +176,13 @@ export const regions: Region[] = [
     needs: [
       { title: "Light, fast pages", body: "Mobile data costs matter to your customers, so we keep pages light: modern image formats, no heavy page builders and quick loading on a phone." },
       { title: "WhatsApp first", body: "Ordering, quotes and bookings that land in your WhatsApp, the way CellCraft sells phones and Zama Zama takes bay bookings." },
-      { title: "POPIA-aware forms", body: "Forms that collect only what you need and explain why, in line with the Protection of Personal Information Act, and no advertising trackers by default." },
+      { title: "POPIA aware forms", body: "Forms that collect only what you need and explain why, in line with the Protection of Personal Information Act, and no advertising trackers by default." },
       { title: "Local search", body: "A page for each service and area you cover, consistent business details and structured data, ready for your Google Business Profile." },
     ],
     work: ["zama-zama", "cellcraft", "global-q-solutions"],
     faq: [
       { q: "Do you have a South African address?", a: "Yes: 18 Lower Burg Street, Cape Town, Western Cape, 8001. You can also call us on +27 61 069 7051. The design and development team works remotely from Pakistan, three hours ahead of you." },
-      { q: "Have you built sites for South African businesses?", a: "Yes. Zama Zama Autofitment in Mitchell's Plain and the CellCraft phone store are live, and we prepared a redesign proposal for a Cape Town debt-counselling firm. All three are on our Work page." },
+      { q: "Have you built sites for South African businesses?", a: "Yes. Zama Zama Autofitment in Mitchell's Plain and the CellCraft phone store are live, and we prepared a redesign proposal for a Cape Town debt counselling firm. All three are on our Work page." },
       { q: "Can you show prices in Rand?", a: "Yes. Product prices on your site can be in Rand, as CellCraft's are. Our own quotes are in US dollars and fixed for the agreed scope." },
     ],
   },
@@ -192,16 +192,16 @@ export const regions: Region[] = [
     audience: "Australian businesses",
     title: "Web Design Agency for Australian Small Businesses",
     description:
-      "Custom websites, booking and quote forms, e-commerce and branding for Australian businesses, from a remote studio with fixed USD quotes.",
+      "Custom websites, booking and quote forms, ecommerce and branding for Australian businesses, from a remote studio with fixed USD quotes.",
     h1: "Web design for Australian small businesses",
     intro:
-      "We build websites for Australian trades, service businesses, cafes and online stores: fast, mobile-first sites that get customers to call, book or request a quote. The studio is remote and based in Pakistan; our mornings overlap your afternoons.",
+      "We build websites for Australian trades, service businesses, cafes and online stores: fast, mobile first sites that get customers to call, book or request a quote. The studio is remote and based in Pakistan; our mornings overlap your afternoons.",
     overlap: {
       label: "Your afternoons, our mornings",
       body: "Sydney and Melbourne are 5 to 6 hours ahead of Pakistan, and Perth 3 hours. When your day winds down, ours is in full swing, and you wake up to progress.",
     },
     needs: [
-      { title: "Quotes and bookings on a phone", body: "Click-to-call, instant estimators and booking forms, like the quote estimator on Heartwood Tree Co. and the bay booking on Zama Zama." },
+      { title: "Quotes and bookings on a phone", body: "Click to call, instant estimators and booking forms, like the quote estimator on Heartwood Tree Co. and the bay booking on Zama Zama." },
       { title: "Local search", body: "A page for each service and suburb you cover, consistent business details and structured data, ready to pair with your Google Business Profile." },
       { title: "Privacy and accessibility", body: "Forms and analytics built with the Australian Privacy Principles in mind, and pages built to WCAG 2.2 AA." },
       { title: "Sites you can update", body: "Clear handover and simple ways to change prices, menus and photos without calling a developer." },

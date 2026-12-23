@@ -4,7 +4,7 @@ import { contact } from "@/lib/site";
 import { EmberLight, Spark, StarField } from "@/components/ui/Atmosphere";
 import { OpenBriefButton } from "@/components/premium/OpenBriefButton";
 
-/** Closing call-to-action: a glass panel with ember light, star-field and three ways to start. */
+/** Closing call to action: a glass panel with ember light, star-field and three ways to start. */
 export function ContactCTA({ title = "Have something ambitious in mind?" }: { title?: string }) {
   return (
     <section className="py-[clamp(3rem,6vw,5rem)]" aria-labelledby="cta-title">

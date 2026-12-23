@@ -325,7 +325,7 @@ export function Estimator({ onRequestQuote }: { onRequestQuote: (h: EstimateHand
           </button>
           <p className="mt-4 flex gap-2 text-xs leading-relaxed text-mute">
             <Info size={14} className="mt-0.5 shrink-0" aria-hidden />
-            Preliminary estimate only, not a binding quotation. No payment is collected here. Hosting, domains, third-party subscriptions,
+            Preliminary estimate only, not a binding quotation. No payment is collected here. Hosting, domains, third party subscriptions,
             stock assets and API costs are excluded.
           </p>
         </div>

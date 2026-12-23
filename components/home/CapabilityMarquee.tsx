@@ -1,6 +1,6 @@
 import { Spark } from "@/components/ui/Atmosphere";
 
-const items = ["Brand Identity", "Next.js Development", "UI/UX Design", "3D & CGI", "Motion Graphics", "AI Integrations", "E-commerce", "Campaign Creative"];
+const items = ["Brand Identity", "Next.js Development", "UI/UX Design", "3D & CGI", "Motion Graphics", "AI Integrations", "Ecommerce", "Campaign Creative"];
 
 export function CapabilityMarquee() {
   const row = [...items, ...items];

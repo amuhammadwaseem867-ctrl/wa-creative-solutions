@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Insights: Web Design Costs, Accessibility & Bilingual Websites",
   description:
-    "Practical guides on website costs in the USA, UK, Australia and Saudi Arabia, the European Accessibility Act, bilingual Arabic-English sites and choosing a web design agency.",
+    "Practical guides on website costs in the USA, UK, Australia and Saudi Arabia, the European Accessibility Act, bilingual Arabic and English sites and choosing a web design agency.",
   alternates: { canonical: "/insights" },
   openGraph: { url: "/insights", title: `Insights | ${site.name}` },
 };

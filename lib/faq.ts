@@ -27,6 +27,6 @@ export const pricingFaq = [
   },
   {
     q: "Who owns the work?",
-    a: "On full payment, ownership of the final approved deliverables transfers to you, excluding third-party assets (fonts, stock, plugins) that remain under their own licences. See our terms for details.",
+    a: "On full payment, ownership of the final approved deliverables transfers to you, excluding third party assets (fonts, stock, plugins) that remain under their own licences. See our terms for details.",
   },
 ];

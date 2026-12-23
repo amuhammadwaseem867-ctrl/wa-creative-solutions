@@ -7,9 +7,9 @@ import { liveProjects } from "@/lib/live-projects";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Portfolio: Websites, E-commerce & Brand Identity",
+  title: "Portfolio: Websites, Ecommerce & Brand Identity",
   description:
-    "Live websites, e-commerce stores, SaaS platforms and brand identity work by WA Creative Solution, with screenshots of every deployed build.",
+    "Live websites, ecommerce stores, SaaS platforms and brand identity work by WA Creative Solution, with screenshots of every deployed build.",
   alternates: { canonical: "/work" },
   openGraph: { url: "/work", title: `Work | ${site.name}` },
 };

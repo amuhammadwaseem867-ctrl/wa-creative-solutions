@@ -36,11 +36,11 @@ export const articles: Article[] = [
       {
         h: "The short answer",
         body: [
-          "For a professionally designed small business website (five to ten pages, mobile-first, a contact or booking form and basic search optimisation), published 2026 guides cluster around these ranges. Treat them as rough: almost every guide is written by a business that sells websites.",
+          "For a professionally designed small business website (five to ten pages, mobile first, a contact or booking form and basic search optimisation), published 2026 guides cluster around these ranges. Treat them as rough: almost every guide is written by a business that sells websites.",
           {
             list: [
               "United States: about $1,500 to $5,000 with a freelancer, $3,000 to $8,000 with a local agency, and $10,000 or more for a fully custom build with content and SEO strategy.",
-              "United Kingdom: about £2,000 to £8,000 for an agency-built small business site, with starter packages from roughly £1,500 and branded professional-services sites at £5,000 to £10,000.",
+              "United Kingdom: about £2,000 to £8,000 for an agency built small business site, with starter packages from roughly £1,500 and branded professional services sites at £5,000 to £10,000.",
               "Australia: freelancers from about A$1,000 to A$10,000; some agencies advertise fixed packages from around A$3,500, and one guide puts typical agency pricing from about A$10,000.",
               "Saudi Arabia: estimates range from about SAR 8,000 to SAR 25,000 at the lower end to SAR 45,000 and more for custom design, with bilingual corporate sites quoted far higher.",
             ],
@@ -56,7 +56,7 @@ export const articles: Article[] = [
               "Custom design or a template. A template is faster and cheaper; a custom design fits your brand and your customers but takes longer.",
               "Features. Online payments, bookings, a product catalogue, member logins or a dashboard each add design, development and testing time.",
               "Content. Writing the copy, taking or sourcing photos and translating pages are often left out of a quote and added later.",
-              "Languages. A second language, especially a right-to-left one like Arabic, is closer to a second website than a setting.",
+              "Languages. A second language, especially a right to left one like Arabic, is closer to a second website than a setting.",
               "Integrations. Connecting to a CRM, accounting software, WhatsApp or a payment provider each needs work and testing.",
             ],
           },
@@ -65,8 +65,8 @@ export const articles: Article[] = [
       {
         h: "The running costs people forget",
         body: [
-          "The build is a one-off; the site also has to live somewhere. Budget for a domain name, hosting, email, any paid plugins or services, and someone to keep it updated and secure. One US guide puts the all-in yearly running cost of most small business sites at roughly $1,100 to $5,000 before advertising, and UK guides quote £50 to £300 a month for hosting, updates and security on a managed plan.",
-          "A modern static or server-rendered site (the way we build) is usually cheap to host, because there is no database or plugin stack to patch every month.",
+          "The build is a one time cost; the site also has to live somewhere. Budget for a domain name, hosting, email, any paid plugins or services, and someone to keep it updated and secure. One US guide puts the all in yearly running cost of most small business sites at roughly $1,100 to $5,000 before advertising, and UK guides quote £50 to £300 a month for hosting, updates and security on a managed plan.",
+          "A modern static or server rendered site (the way we build) is usually cheap to host, because there is no database or plugin stack to patch every month.",
         ],
       },
       {
@@ -83,7 +83,7 @@ export const articles: Article[] = [
             steps: [
               "Write down what the site must do: the pages, the forms, payments or bookings, and the languages.",
               "Ask every designer for a fixed written quote against that list, with what is excluded.",
-              "Check the work: live sites you can open on your phone, not only mock-ups.",
+              "Check the work: live sites you can open on your phone, not only mockups.",
               "Confirm ownership: you should own the domain, the hosting account, the code and the design files.",
               "Ask what happens after launch: support period, updates and what they cost.",
             ],
@@ -108,7 +108,7 @@ export const articles: Article[] = [
   },
   {
     slug: "european-accessibility-act-website-guide",
-    title: "The European Accessibility Act and your website: a plain-English guide",
+    title: "The European Accessibility Act and your website: a plain English guide",
     description:
       "The European Accessibility Act has applied since 28 June 2025. Who it covers (including sellers outside the EU), the microenterprise exemption, the standard it points to, and a practical checklist.",
     published: "2026-11-09",
@@ -121,7 +121,7 @@ export const articles: Article[] = [
       {
         h: "What the EAA is",
         body: [
-          "The EAA is an EU directive that sets accessibility requirements for a list of everyday products and services, including e-commerce, banking services, e-books, transport ticketing and consumer devices. Each EU country has written it into national law, and those rules have applied since 28 June 2025.",
+          "The EAA is an EU directive that sets accessibility requirements for a list of everyday products and services, including ecommerce, banking services, ebooks, transport ticketing and consumer devices. Each EU country has written it into national law, and those rules have applied since 28 June 2025.",
         ],
       },
       {
@@ -168,13 +168,13 @@ export const articles: Article[] = [
       {
         h: "How we build for it",
         body: [
-          "Every site we build targets WCAG 2.2 AA: semantic HTML, labelled forms, keyboard support, reduced-motion handling and contrast checks. We test with a keyboard and a screen reader before launch and can write the accessibility statement with you.",
+          "Every site we build targets WCAG 2.2 AA: semantic HTML, labelled forms, keyboard support, reduced motion handling and contrast checks. We test with a keyboard and a screen reader before launch and can write the accessibility statement with you.",
         ],
       },
     ],
     sources: [
       { label: "Level Access: European Accessibility Act overview", url: "https://www.levelaccess.com/compliance-overview/european-accessibility-act/" },
-      { label: "e-include: who the EAA applies to and what it asks for", url: "https://e-include.eu/web-accessibility/european-accessibility-act/" },
+      { label: "European Accessibility Act explainer: who it applies to and what it asks for", url: "https://e-include.eu/web-accessibility/european-accessibility-act/" },
       { label: "Siteimprove: EAA frequently asked questions", url: "https://siteimprove.com/en/blog/the-european-accessibility-act-frequently-asked-questions/" },
     ],
   },
@@ -182,7 +182,7 @@ export const articles: Article[] = [
     slug: "bilingual-arabic-english-website-guide",
     title: "Building a bilingual Arabic and English website: a guide for Saudi and UAE businesses",
     description:
-      "Right-to-left layouts, Arabic typography, separate language URLs and hreflang, translated metadata and WhatsApp ordering: what a proper bilingual Arabic-English website needs.",
+      "Right to left layouts, Arabic typography, separate language URLs and hreflang, translated metadata and WhatsApp ordering: what a proper bilingual Arabic and English website needs.",
     published: "2026-11-09",
     readMinutes: 6,
     tag: "Saudi Arabia & UAE",
@@ -191,7 +191,7 @@ export const articles: Article[] = [
       "Most customers in Saudi Arabia and the UAE search in both Arabic and English, so a business that only has one language misses half its searches. A translation widget does not fix this. Here is what a properly bilingual site needs.",
     sections: [
       {
-        h: "1. A real right-to-left layout",
+        h: "1. A real right to left layout",
         body: [
           "Arabic reads right to left, so the whole layout mirrors: navigation starts on the right, text aligns right, and arrows and progress indicators point the other way. Done properly, this comes from the page's direction setting and logical CSS (start and end instead of left and right), so the Arabic version is not a fragile copy of the English one.",
           "Some things do not mirror: logos, phone numbers, product photos and media controls stay as they are.",
@@ -227,9 +227,9 @@ export const articles: Article[] = [
         body: [
           {
             list: [
-              "Forms should accept both Arabic-Indic and Western digits in phone numbers.",
+              "Forms should accept both Arabic Indic and Western digits in phone numbers.",
               "Prices and dates need a consistent format in each language.",
-              "WhatsApp is how many customers prefer to order and ask questions; a button that sends a ready-made message with the product or service chosen removes friction.",
+              "WhatsApp is how many customers prefer to order and ask questions; a button that sends a ready made message with the product or service chosen removes friction.",
               "Collect only the personal data you need, and explain why, in line with Saudi Arabia's Personal Data Protection Law and the UAE's data protection rules.",
             ],
           },
@@ -238,7 +238,7 @@ export const articles: Article[] = [
       {
         h: "How we approach it",
         body: [
-          "We build bilingual sites with Next.js: separate Arabic and English pages, right-to-left layout from logical CSS, suitable Arabic fonts and hreflang between the two. You supply or approve the Arabic copy, and we make sure both versions rank.",
+          "We build bilingual sites with Next.js: separate Arabic and English pages, right to left layout from logical CSS, suitable Arabic fonts and hreflang between the two. You supply or approve the Arabic copy, and we make sure both versions rank.",
         ],
       },
     ],
@@ -272,7 +272,7 @@ export const articles: Article[] = [
         body: [
           {
             list: [
-              "Speed: a well-built Next.js site is usually faster out of the box, which helps Core Web Vitals and mobile visitors. A WordPress site can be fast too, with careful theme and plugin choices.",
+              "Speed: a well built Next.js site is usually faster out of the box, which helps Core Web Vitals and mobile visitors. A WordPress site can be fast too, with careful theme and plugin choices.",
               "Security: Next.js sites, especially static ones, have very little to attack. WordPress needs regular core, theme and plugin updates.",
               "Editing: WordPress wins for teams who publish often and want to edit every page themselves. With Next.js, content you change often can sit in simple data files or a headless CMS.",
               "Design freedom: Next.js has no theme limits, so motion, 3D and custom interactions are straightforward.",
@@ -284,7 +284,7 @@ export const articles: Article[] = [
       {
         h: "Our rule of thumb",
         body: [
-          "Choose WordPress if your team publishes several posts a week and needs to edit every page without a developer, or if your budget only allows a template. Choose Next.js if speed, a distinctive brand, custom features (bookings, catalogues, dashboards, AI assistants) or long-term security matter more. If you are unsure, tell us what the site needs to do and we will recommend honestly, even if the answer is not us.",
+          "Choose WordPress if your team publishes several posts a week and needs to edit every page without a developer, or if your budget only allows a template. Choose Next.js if speed, a distinctive brand, custom features (bookings, catalogues, dashboards, AI assistants) or long term security matter more. If you are unsure, tell us what the site needs to do and we will recommend honestly, even if the answer is not us.",
         ],
       },
     ],

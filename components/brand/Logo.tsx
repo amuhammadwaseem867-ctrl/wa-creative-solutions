@@ -36,7 +36,7 @@ export function Monogram({ tone = "accent", className, title }: MonogramProps) {
 
 type LogoProps = { tone?: LogoTone; className?: string; compact?: boolean };
 
-/** Primary horizontal lock-up: hexagon monogram + two-line wordmark. */
+/** Primary horizontal lockup: hexagon monogram + two-line wordmark. */
 export function Logo({ tone = "accent", className = "", compact = false }: LogoProps) {
   const c = toneColors[tone];
   return (

@@ -39,15 +39,15 @@ export const services: Service[] = [
     title: "Website Design & Development",
     short: "Fast, considered websites built to turn attention into enquiries.",
     description:
-      "Strategy-led UI/UX and hand-built Next.js engineering. Every layout is designed around a clear conversion path and shipped with performance, accessibility and SEO foundations in place.",
+      "Strategy led UI/UX and hand built Next.js engineering. Every layout is designed around a clear conversion path and shipped with performance, accessibility and SEO foundations in place.",
     deliverables: [
       "Premium business websites",
       "Custom landing pages",
-      "E-commerce websites",
+      "Ecommerce websites",
       "Interactive portfolio websites",
       "Next.js web applications",
       "UI/UX design",
-      "Conversion-focused website optimisation",
+      "Conversion focused website optimisation",
     ],
     outcomes: ["Responsive design system", "Production Next.js build", "Handover documentation"],
     visual: "web",
@@ -61,9 +61,9 @@ export const services: Service[] = [
     description:
       "We help teams adopt AI where it genuinely helps: faster concept development, smarter workflows and assistants that answer customers in your brand's voice, with humans kept in the loop.",
     deliverables: [
-      "AI-assisted creative workflows",
+      "AI assisted creative workflows",
       "Creative concept development",
-      "AI-powered business experiences",
+      "AI powered business experiences",
       "Workflow automation consulting",
       "AI chatbot integrations",
       "Intelligent customer experience solutions",
@@ -87,7 +87,7 @@ export const services: Service[] = [
       "Product launch visuals",
       "Cinematic brand films",
     ],
-    outcomes: ["Styleframes", "Rendered stills or animation", "Platform-ready exports"],
+    outcomes: ["Styleframes", "Rendered stills or animation", "Platform ready exports"],
     visual: "cgi",
     inquiryValue: "3d-motion",
   },
@@ -95,7 +95,7 @@ export const services: Service[] = [
     id: "marketing",
     index: "05",
     title: "Digital Marketing & Content",
-    short: "Campaign creative built as a system, not a one-off post.",
+    short: "Campaign creative built as a system, not a one time post.",
     description:
       "We direct and design the content that carries your brand day to day: reusable templates, campaign concepts and ad assets that stay consistent across every channel.",
     deliverables: [
@@ -119,11 +119,11 @@ export const services: Service[] = [
     deliverables: [
       "Marketing collateral",
       "Presentation design",
-      "Print-ready materials",
+      "Print ready materials",
       "Advertising campaigns",
       "Editorial design",
     ],
-    outcomes: ["Layout system", "Print-ready files", "Editable source templates"],
+    outcomes: ["Layout system", "Print ready files", "Editable source templates"],
     visual: "editorial",
     inquiryValue: "graphic",
   },

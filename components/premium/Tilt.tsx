@@ -4,7 +4,7 @@ import { useRef } from "react";
 
 /**
  * Tilts its content toward the pointer in 3D and moves a soft light glare across it.
- * Mouse only; touch and reduced-motion visitors get the content flat.
+ * Mouse only; touch and reduced motion visitors get the content flat.
  */
 export function Tilt({ children, className = "", max = 6 }: { children: React.ReactNode; className?: string; max?: number }) {
   const ref = useRef<HTMLDivElement>(null);

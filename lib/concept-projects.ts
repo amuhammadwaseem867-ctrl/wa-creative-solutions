@@ -1,7 +1,7 @@
 import type { Project, ProjectImage } from "./projects";
 
 /**
- * CONCEPT PROJECTS, self-initiated brand and graphic design explorations, always labelled
+ * CONCEPT PROJECTS, self initiated brand and graphic design explorations, always labelled
  * as concepts. Images are WebP exports in public/portfolio/concepts/<slug>/.
  */
 const img = (slug: string, file: string, alt: string, width: number, height: number, caption?: string): ProjectImage => ({
@@ -19,13 +19,13 @@ export const conceptProjects: Project[] = [
     discipline: "Brand Identity · Packaging · Web",
     categories: ["graphic"],
     kind: "concept",
-    summary: "A luxury coffee brand built around slow craft, origin stories and an editorial e-commerce experience.",
+    summary: "A luxury coffee brand built around slow craft, origin stories and an editorial ecommerce experience.",
     overview:
-      "Ember & Oak is a concept specialty-coffee brand shaped around carefully sourced beans and the rituals that make coffee memorable. Warm natural tones, refined typography and an editorial visual language create a brand that feels timeless, tactile and quietly premium.",
+      "Ember & Oak is a concept specialty coffee brand shaped around carefully sourced beans and the rituals that make coffee memorable. Warm natural tones, refined typography and an editorial visual language create a brand that feels timeless, tactile and quietly premium.",
     challenge:
-      "Specialty coffee is crowded with near-identical kraft-paper aesthetics. The brief was to signal craftsmanship and origin without leaning on clichés, and to carry that feeling from a bag on the shelf to a product page on a phone.",
+      "Specialty coffee is crowded with near identical kraft paper aesthetics. The brief was to signal craftsmanship and origin without leaning on clichés, and to carry that feeling from a bag on the shelf to a product page on a phone.",
     solution:
-      "We built a flexible mark and an origin-led packaging system where each bean (Brazil, Colombia, Ethiopia) gets its own character within one family. The website translates the physical identity into an editorial journey through story, packaging, craft and signature blends, designed for product discovery.",
+      "We built a flexible mark and an origin led packaging system where each bean (Brazil, Colombia, Ethiopia) gets its own character within one family. The website translates the physical identity into an editorial journey through story, packaging, craft and signature blends, designed for product discovery.",
     services: ["Brand strategy", "Logo system", "Packaging design", "Art direction", "Website UI design"],
     cover: img("ember-and-oak", "cover", "Ember & Oak brand cover with coffee packaging", 1672, 941),
     gallery: [
@@ -61,7 +61,7 @@ export const conceptProjects: Project[] = [
     services: ["Brand strategy", "Logo design", "Brand guidelines", "Stationery", "Packaging", "Art direction"],
     cover: img("mono", "stationery", "Mono stationery set", 1536, 1024),
     gallery: [
-      img("mono", "cover", "Mono brand identity stationery flat-lay", 1024, 1536, "Identity flat-lay"),
+      img("mono", "cover", "Mono brand identity stationery flat lay", 1024, 1536, "Identity flat lay"),
       img("mono", "logo-primary", "Mono primary logo", 1536, 1024, "Primary logo"),
       img("mono", "logo-grid", "Mono logo construction grid", 1536, 1024, "Construction grid"),
       img("mono", "logo-mark", "Mono logo mark", 1536, 1024, "Logo mark"),
@@ -84,9 +84,9 @@ export const conceptProjects: Project[] = [
     discipline: "Mascot · Brand Identity · Content",
     categories: ["graphic"],
     kind: "concept",
-    summary: "A character-led lifestyle identity that turns a personality into a complete content system.",
+    summary: "A character led lifestyle identity that turns a personality into a complete content system.",
     overview:
-      "Noorah is a playful mascot identity created to give a lifestyle brand a recognisable personality, visual voice and emotional connection across beauty, fashion and self-care content.",
+      "Noorah is a playful mascot identity created to give a lifestyle brand a recognisable personality, visual voice and emotional connection across beauty, fashion and self care content.",
     challenge: "Creator brands need to feel personal while staying consistent across hundreds of posts, thumbnails and products.",
     solution:
       "An expressive character mark, a soft but refined visual language, photography direction, social and YouTube templates, and merchandise: a system that lets the personality scale.",
