@@ -77,7 +77,7 @@ export default async function RegionPage({ params }: PageProps<"/web-design-agen
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <PageHeader eyebrow={`Web design · ${region.name}`} title={region.h1} intro={region.intro}>
+      <PageHeader eyebrow={`Web design · ${region.name}`} ghost={region.name} title={region.h1} intro={region.intro}>
         <div className="flex flex-wrap gap-3">
           <ButtonLink href="/contact">Start a project</ButtonLink>
           <ButtonLink href="/pricing" variant="ghost">

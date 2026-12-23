@@ -39,7 +39,7 @@ export function ServiceShowcase({ service, total, flip = false, priority }: { se
         </figcaption>
       </figure>
 
-      <div className={`lg:col-span-5 ${flip ? "lg:order-1" : ""}`} data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
+      <div className={`glass rounded-[28px] p-6 sm:p-9 lg:col-span-5 ${flip ? "lg:order-1" : ""}`} data-reveal style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
         <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
           <span className="label-bracket flex items-center gap-2 text-white/60">
             {Icon && <Icon size={14} aria-hidden />} Service
@@ -67,7 +67,7 @@ export function ServiceShowcase({ service, total, flip = false, priority }: { se
             <h3 className="label-caps mb-3 text-white/45">Deliverables</h3>
             <ul className="flex flex-wrap gap-1.5">
               {service.deliverables.map((d) => (
-                <li key={d} className="border border-white/10 px-2.5 py-1 text-xs text-white/65">
+                <li key={d} className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-white/70">
                   {d}
                 </li>
               ))}
@@ -94,18 +94,25 @@ export function ServiceShowcase({ service, total, flip = false, priority }: { se
 export function ServiceIndex({ services }: { services: Service[] }) {
   return (
     <nav aria-label="Services on this page">
-      <ol className="grid border-t border-l border-white/10 sm:grid-cols-2 lg:grid-cols-3">
+      <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((s) => {
           const Icon = serviceIcons[s.id];
           return (
-            <li key={s.id} className="border-r border-b border-white/10">
-              <a href={`#${s.id}`} className="group relative flex h-full items-start gap-4 p-5 transition-colors hover:bg-white/[0.03] sm:p-6">
+            <li key={s.id}>
+              <a
+                href={`#${s.id}`}
+                className="glass group relative flex h-full items-start gap-4 rounded-[20px] p-5 transition-[transform,background-color] duration-300 hover:-translate-y-1 hover:bg-white/[0.06] sm:p-6"
+              >
                 <span className="font-display text-sm font-medium text-white/35 tabular-nums">{s.index}</span>
                 <span className="flex-1">
                   <span className="block font-display text-[1.05rem] font-semibold text-paper">{s.title}</span>
                   <span className="mt-1 block text-sm text-white/50">{s.short}</span>
                 </span>
-                {Icon && <Icon size={18} className="mt-0.5 shrink-0 text-white/35 transition-colors group-hover:text-red" aria-hidden />}
+                {Icon && (
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-[#ff6b4a] transition-colors group-hover:bg-[#ff202d] group-hover:text-paper">
+                    <Icon size={16} aria-hidden />
+                  </span>
+                )}
               </a>
             </li>
           );

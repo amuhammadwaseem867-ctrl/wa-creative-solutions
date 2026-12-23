@@ -2,14 +2,15 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { contact } from "@/lib/site";
 import { EmberLight, Spark, StarField } from "@/components/ui/Atmosphere";
+import { OpenBriefButton } from "@/components/premium/OpenBriefButton";
 
-/** Closing call-to-action: a framed slice of the hero, ember light, star-field, spark and bracketed CTA. */
+/** Closing call-to-action: a glass panel with ember light, star-field and three ways to start. */
 export function ContactCTA({ title = "Have something ambitious in mind?" }: { title?: string }) {
   return (
     <section className="py-[clamp(3rem,6vw,5rem)]" aria-labelledby="cta-title">
       <div className="container-site">
-        <div className="corners relative" data-reveal>
-          <div className="relative isolate overflow-hidden border border-white/10 bg-black px-6 py-20 text-center sm:px-14 lg:py-28">
+        <div className="relative" data-reveal>
+          <div className="glass relative isolate overflow-hidden rounded-[32px] bg-black/60 px-6 py-20 text-center sm:px-14 lg:py-28">
             <EmberLight className="h-[115%]" />
             <StarField
               stars={[
@@ -36,9 +37,16 @@ export function ContactCTA({ title = "Have something ambitious in mind?" }: { ti
               <Link href="/contact" className="btn btn-primary">
                 Start a project <ArrowUpRight size={16} aria-hidden />
               </Link>
-              <a href={`mailto:${contact.email}`} className="link-underline text-sm font-medium text-white/75 hover:text-paper">
-                Email us
-              </a>
+              <OpenBriefButton className="btn btn-ghost">Quick brief</OpenBriefButton>
+              {contact.whatsapp ? (
+                <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="link-underline text-sm font-medium text-white/75 hover:text-paper">
+                  WhatsApp us
+                </a>
+              ) : (
+                <a href={`mailto:${contact.email}`} className="link-underline text-sm font-medium text-white/75 hover:text-paper">
+                  Email us
+                </a>
+              )}
             </div>
           </div>
         </div>

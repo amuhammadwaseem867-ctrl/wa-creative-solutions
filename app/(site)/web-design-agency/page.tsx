@@ -18,6 +18,7 @@ export default function RegionsPage() {
   return (
     <>
       <PageHeader
+        ghost="Worldwide"
         eyebrow="Where we work"
         title={
           <>

@@ -32,6 +32,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
+        ghost="About"
         eyebrow="About us"
         title={<>Creativity, engineered for the future</>}
         intro={`${site.name} is a creative technology partner. We turn ambitious ideas into carefully engineered digital experiences, treating brand thinking, design craft and modern engineering as one discipline.`}

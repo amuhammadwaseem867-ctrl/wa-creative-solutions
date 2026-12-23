@@ -20,6 +20,7 @@ export default function WorkPage() {
   return (
     <>
       <PageHeader
+        ghost="Work"
         eyebrow="Selected work"
         title={
           <>
