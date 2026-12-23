@@ -977,7 +977,7 @@ html.pl-on .rise > span {
   inset-inline: var(--gutter, 1.25rem);
   bottom: 1.75rem;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.16em;
