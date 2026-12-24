@@ -34,6 +34,8 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  /* Nothing decorative may widen the page on phones (mobile browsers zoom out to fit overflow). */
+  overflow-x: clip;
   scroll-padding-top: calc(var(--header-h) + 16px);
 }
 
@@ -508,15 +510,26 @@ html.js [data-reveal].is-visible {
   }
 }
 
+/* A ring that grows and fades from the dot. Scale and opacity only, so it never repaints. */
 @keyframes pulse-dot {
   0% {
-    box-shadow: 0 0 0 0 rgb(255 32 45 / 0.6);
+    transform: scale(1);
+    opacity: 0.6;
   }
   100% {
-    box-shadow: 0 0 0 8px rgb(255 32 45 / 0);
+    transform: scale(3.6);
+    opacity: 0;
   }
 }
 .pulse-dot {
+  position: relative;
+}
+.pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: inherit;
   animation: pulse-dot 1.8s ease-out infinite;
 }
 
@@ -1145,5 +1158,36 @@ dialog.brief[open] {
     .tilt {
       transform: none;
     }
+  }
+
+  /* Spinning orbit buttons keep the glass look without re-blurring every frame. */
+  .orbit-ring .glass {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: linear-gradient(155deg, rgb(40 22 20 / 0.92), rgb(14 10 10 / 0.9));
+  }
+}
+
+/* Phones: a lighter blur keeps scrolling smooth on smaller GPUs. */
+@media (max-width: 767px) {
+  .glass,
+  .card,
+  .btn-primary,
+  .btn-ghost,
+  .chip {
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+  .glass-shape,
+  .orbit-ring .glass {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-dot::after {
+    animation: none;
+    opacity: 0;
   }
 }

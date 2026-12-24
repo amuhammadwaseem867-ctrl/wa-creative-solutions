@@ -35,7 +35,7 @@ const DEFAULT_STARS: [number, number, number][] = [
 
 export function StarField({ stars = DEFAULT_STARS, className = "" }: { stars?: [number, number, number][]; className?: string }) {
   return (
-    <div aria-hidden className={`pointer-events-none absolute inset-0 -z-20 ${className}`}>
+    <div aria-hidden className={`pointer-events-none absolute inset-0 -z-20 overflow-hidden ${className}`}>
       <div className="cross-grid absolute inset-0" />
       {stars.map(([x, y, delay]) => (
         <span key={`${x}-${y}`} className="twinkle" style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${delay}s` }} />

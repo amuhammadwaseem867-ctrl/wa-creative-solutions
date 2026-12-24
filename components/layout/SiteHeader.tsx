@@ -63,9 +63,9 @@ export function SiteHeader() {
           scrolled && !open ? "border-b border-white/[0.07] bg-ink/70 backdrop-blur-xl" : "border-b border-transparent"
         }`}
       >
-        <div className="container-site flex h-[76px] items-center justify-between gap-6">
+        <div className="container-site flex h-[76px] items-center justify-between gap-3 sm:gap-6">
           <Link href="/" className="relative z-10" aria-label={`${site.name}, home`}>
-            <Logo className="text-[1.05rem]" />
+            <Logo className="text-[0.92rem] min-[380px]:text-[1.05rem]" />
           </Link>
 
           <nav aria-label="Primary" className="hidden xl:block">
@@ -94,7 +94,7 @@ export function SiteHeader() {
             <button
               ref={toggleRef}
               type="button"
-              className="glass flex h-10 items-center gap-3 rounded-full border border-white/15 px-4 text-sm font-medium text-paper xl:hidden"
+              className="glass flex h-10 shrink-0 items-center gap-2.5 rounded-full border border-white/15 px-3.5 text-sm font-medium text-paper min-[380px]:gap-3 min-[380px]:px-4 xl:hidden"
               aria-expanded={open}
               aria-controls="mobile-menu"
               onClick={() => setOpen((o) => !o)}

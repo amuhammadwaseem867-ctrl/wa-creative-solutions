@@ -31,7 +31,7 @@ export function WorkExplorer() {
         <div
           role="group"
           aria-label="Filter by field"
-          className="-mx-[var(--gutter)] flex [scrollbar-width:none] gap-2 overflow-x-auto px-[var(--gutter)] pb-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0"
+          className="-mx-[var(--gutter)] flex [scrollbar-width:none] gap-2 overflow-x-auto px-[var(--gutter)] pb-1 [mask-image:linear-gradient(90deg,#000_82%,transparent)] md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:[mask-image:none]"
         >
           {[{ id: "all" as const, label: "All work" }, ...workCategories].map((f) => {
             const n = countFor(f.id);

@@ -3,7 +3,7 @@ import { comparisonRows, packages } from "@/lib/pricing";
 
 export function ComparisonTable() {
   return (
-    <div className="-mx-[var(--gutter)] overflow-x-auto px-[var(--gutter)]" tabIndex={0} role="region" aria-label="Package comparison table (scrolls horizontally)">
+    <div className="-mx-[var(--gutter)] overflow-x-auto px-[var(--gutter)] [mask-image:linear-gradient(90deg,#000_85%,transparent)] lg:[mask-image:none]" tabIndex={0} role="region" aria-label="Package comparison table (scrolls horizontally)">
       <table className="w-full min-w-[760px] border-collapse text-left text-[0.95rem]">
         <caption className="sr-only">What each package includes</caption>
         <thead>
