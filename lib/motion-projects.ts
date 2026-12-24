@@ -36,12 +36,11 @@ export const motionProjects: Project[] = [
     features: ["Zipper slider tied to real load progress", "Counter from 000 to 100", "Split reveal into the home page", "Plays once per visit", "Waits for fonts and images before revealing"],
     tech: ["Next.js", "Framer Motion"],
     services: ["Motion design", "Front end development"],
-    cover: motion("af7-zipper-preloader", "AF7 website preloader: a zipper closing as the page loads, with a load counter", "Recorded from the live site"),
+    cover: motion("af7-zipper-preloader", "AF7 website preloader: a zipper closing as the page loads, with a load counter", "Recorded from the AF7 website"),
     gallery: [
       still("af7-zipper-preloader", 1, "AF7 preloader mid-load, zipper half closed", "Loading"),
       still("af7-zipper-preloader", 2, "AF7 home page revealed after the preloader", "Reveal into the home page"),
     ],
-    liveUrl: "https://af7-tau.vercel.app",
   },
   {
     slug: "nexframe-window-frame-preloader",
