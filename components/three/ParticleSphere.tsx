@@ -210,7 +210,7 @@ function FirstFrame({ onReady }: { onReady: () => void }) {
 export default function ParticleSphere({ pointer, scroll, quality, animate, active, onReady }: Props) {
   return (
     <Canvas
-      dpr={quality === "high" ? [1, 2] : [1, 1.5]}
+      dpr={quality === "high" ? [1, 1.5] : [1, 1.25]}
       gl={{ antialias: false, powerPreference: "high-performance", alpha: true, premultipliedAlpha: true }}
       camera={{ position: [0, 0, 5.2], fov: 35 }}
       frameloop={!active ? "never" : animate ? "always" : "demand"}

@@ -114,7 +114,7 @@ export function WaterBackground() {
 
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const coarse = window.matchMedia("(pointer: coarse)").matches;
-    const quality = coarse ? 0.4 : 0.6;
+    const quality = coarse ? 0.33 : 0.5;
     const ripples = new Float32Array(MAX_RIPPLES * 4);
     let next = 0;
     const start = performance.now();
@@ -158,9 +158,16 @@ export function WaterBackground() {
 
     let raf = 0;
     let last = 0;
+    // While the page is being scrolled the browser is busy repainting content, so the water
+    // holds its last frame and picks up again a moment after scrolling stops.
+    let scrolledAt = 0;
+    const onScroll = () => {
+      scrolledAt = performance.now();
+    };
     const loop = (t: number) => {
       raf = requestAnimationFrame(loop);
-      if (t - last < 1000 / 40) return; // ~40 fps is plenty for slow water
+      if (t - last < 1000 / 30) return; // 30 fps is plenty for slow water
+      if (t - scrolledAt < 160) return;
       last = t;
       draw();
     };
@@ -181,6 +188,7 @@ export function WaterBackground() {
     }
     window.addEventListener("pointermove", onMove, { passive: true });
     window.addEventListener("pointerdown", onDown, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
     document.addEventListener("visibilitychange", onVisible);
     raf = requestAnimationFrame(loop);
     canvas.dataset.ready = "1";
@@ -190,6 +198,7 @@ export function WaterBackground() {
       window.removeEventListener("resize", resize);
       window.removeEventListener("pointermove", onMove);
       window.removeEventListener("pointerdown", onDown);
+      window.removeEventListener("scroll", onScroll);
       document.removeEventListener("visibilitychange", onVisible);
     };
   }, []);

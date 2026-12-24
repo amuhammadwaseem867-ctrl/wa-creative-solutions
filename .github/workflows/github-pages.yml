@@ -37,6 +37,9 @@ jobs:
       - name: Remove server-only code
         run: rm -rf app/api app/admin proxy.ts
 
+      - name: Make smaller image sizes
+        run: node scripts/image-variants.mjs
+
       - name: Build static site
         run: npx next build
         env:
